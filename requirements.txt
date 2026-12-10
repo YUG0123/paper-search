@@ -4,7 +4,6 @@ pandas
 tqdm
 tabulate
 sentence-transformers
-faiss-cpu
 gradio
 anthropic
 pytest
