@@ -6,7 +6,9 @@ Queries come in 3 styles (keyword / question / description) so we can later see 
 method handles best.
 
 Run:  python -m src.make_queries --data D:\\arxiv-metadata-oai-snapshot.json --n 20000 --num-queries 200
-Needs the ANTHROPIC_API_KEY environment variable.
+Two backends:
+  --backend hf         FREE. Runs an open model (Qwen2.5-3B-Instruct) on a GPU, e.g. Colab.   (default)
+  --backend anthropic  Paid. Needs the ANTHROPIC_API_KEY environment variable.
 """
 import argparse
 import json
@@ -112,13 +114,20 @@ def main():
     p.add_argument("--data", required=True)
     p.add_argument("--n", type=int, default=20000, help="corpus size (must match run_experiments.py)")
     p.add_argument("--num-queries", type=int, default=200)
-    p.add_argument("--model", default="claude-haiku-5-5")
+    p.add_argument("--backend", choices=["hf", "anthropic"], default="hf")
+    p.add_argument("--model", default="claude-haiku-5-5", help="Anthropic model name (anthropic backend)")
+    p.add_argument("--hf-model", default="Qwen/Qwen2.5-3B-Instruct", help="Hugging Face model (hf backend)")
     p.add_argument("--out", default=None)
     args = p.parse_args()
-    from anthropic import Anthropic  # reads ANTHROPIC_API_KEY from the environment
+    if args.backend == "hf":
+        from src.hf_client import HFClient
+        client, model = HFClient(args.hf_model), args.hf_model
+    else:
+        from anthropic import Anthropic  # reads ANTHROPIC_API_KEY from the environment
+        client, model = Anthropic(), args.model
     df = load_arxiv(args.data, max_docs=args.n)
     out = args.out or f"data/queries_n{args.n}.jsonl"
-    generate_queries(df, args.num_queries, Anthropic(), args.model, out)
+    generate_queries(df, args.num_queries, client, model, out)
 
 
 if __name__ == "__main__":
