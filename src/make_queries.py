@@ -52,6 +52,25 @@ def _words(text):
 _SELF_REFERENCE = re.compile(r"\b(the|this) (paper|work|study|proposed|authors?)\b|\b(your|our)\b", re.I)
 
 
+_WH = {"how", "what", "why", "which", "when", "where", "who", "can", "does", "do", "is", "are", "should"}
+
+
+def infer_style(query):
+    """Label a query by what it LOOKS like, because the LLM's own style labels are unreliable.
+    question: ends with '?' or starts with a question word
+    keyword:  short (<=6 words), or lowercase and <=9 words, like text typed into a search box
+    description: everything else"""
+    q = query.strip()
+    words = q.split()
+    if not words:
+        return "keyword"
+    if q.endswith("?") or words[0].lower() in _WH:
+        return "question"
+    if len(words) <= 6 or (len(words) <= 9 and q[0].islower()):
+        return "keyword"
+    return "description"
+
+
 def is_bad_query(query):
     """Queries that cannot work as real searches: they refer to 'the paper' / 'your method',
     or contain garbled snake_case tokens."""
@@ -111,10 +130,11 @@ def generate_queries(df, num_queries, client, model, out_path, seed=0, max_failu
     return n_done
 
 
-def load_queries(path, corpus_ids=None):
+def load_queries(path, corpus_ids=None, relabel=False):
     """Read the query file. Returns (queries, qrels, meta):
          queries = {qid: text},  qrels = {qid: {doc_id: 2}},  meta = {qid: style}
-    Queries whose paper is not in the corpus are dropped (they could never be found)."""
+    Queries whose paper is not in the corpus are dropped (they could never be found).
+    relabel=True replaces the LLM's style label with infer_style(query)."""
     queries, qrels, meta, dropped = {}, {}, {}, 0
     ids = set(corpus_ids) if corpus_ids is not None else None
     with open(path, encoding="utf-8") as f:
@@ -125,7 +145,7 @@ def load_queries(path, corpus_ids=None):
                 continue
             queries[r["qid"]] = r["query"]
             qrels[r["qid"]] = {r["doc_id"]: 2}
-            meta[r["qid"]] = r["style"]
+            meta[r["qid"]] = infer_style(r["query"]) if relabel else r["style"]
     if dropped:
         print(f"Warning: dropped {dropped} queries whose paper is not in this corpus "
               f"(use the same --n as when you generated them)")

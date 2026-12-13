@@ -85,7 +85,7 @@ def main():
     a = p.parse_args()
 
     df = load_arxiv(a.data, max_docs=a.n)
-    queries, qrels, meta = load_queries(a.queries or f"data/queries_n{a.n}.jsonl", corpus_ids=df["id"])
+    queries, qrels, meta = load_queries(a.queries or f"data/queries_n{a.n}.jsonl", corpus_ids=df["id"], relabel=True)
     print(f"{len(df)} papers, {len(queries)} queries")
     systems = build_systems(df, a.systems.split(","), a.n, a.device)
     table, by_style, pq = run_experiment(df, queries, qrels, meta, systems)

@@ -1,0 +1,200 @@
+{"qid": "q0001", "query": "image description clarity evaluation dataset", "doc_id": "1511.02283", "style": "keyword"}
+{"qid": "q0002", "query": "How do different optimization techniques affect the accuracy and efficiency of physics-informed neural networks in complex system modeling?", "doc_id": "2504.07379", "style": "question"}
+{"qid": "q0003", "query": "Aiming to enhance universal domain adaptation by effectively distinguishing known and unknown samples through their inter-sample relationships.", "doc_id": "2207.09280", "style": "description"}
+{"qid": "q0004", "query": "ai transfer learning small datasets quality control", "doc_id": "2409.10104", "style": "keyword"}
+{"qid": "q0005", "query": "How does the phasor field method enable accurate NLOS imaging with complex scenarios?", "doc_id": "1810.07535", "style": "question"}
+{"qid": "q0006", "query": "Understanding the impact of $L^2$ regularization in deep neural networks through the lens of complexity and non-convex optimization techniques.", "doc_id": "1902.02881", "style": "description"}
+{"qid": "q0007", "query": "online adaptive control adversarial uncertainty", "doc_id": "2308.08138", "style": "keyword"}
+{"qid": "q0008", "query": "How does incorporating differential privacy affect the accuracy of predicting GI cancer status from histological images?", "doc_id": "2502.11329", "style": "question"}
+{"qid": "q0009", "query": "A novel approach to enhance knowledge graph completion by integrating association rules with graph attention networks, focusing on multi-hop neighbor embeddings.", "doc_id": "2011.08431", "style": "description"}
+{"qid": "q0010", "query": "glasses image editing framework comparison", "doc_id": "2210.14145", "style": "keyword"}
+{"qid": "q0011", "query": "How does incorporating neural networks improve the accuracy and interpretability of discrete choice models?", "doc_id": "2002.00922", "style": "question"}
+{"qid": "q0012", "query": "Identifying and leveraging feature pathway-induced catastrophic overfitting to enhance adversarial robustness without compromising clean sample accuracy.", "doc_id": "2402.18211", "style": "description"}
+{"qid": "q0013", "query": "early fusion visual qa models analysis", "doc_id": "1809.04482", "style": "keyword"}
+{"qid": "q0014", "query": "How does feature selection improve the performance of machine learning models on large datasets?", "doc_id": "2201.06821", "style": "question"}
+{"qid": "q0015", "query": "How do automated guides enhance human-AI collaboration in diverse language tasks?", "doc_id": "2504.02965", "style": "description"}
+{"qid": "q0016", "query": "weighted sampling bipartite networks similarity estimation", "doc_id": "1712.08685", "style": "keyword"}
+{"qid": "q0017", "query": "How does LEAD effectively distinguish target-private data in source-free domain adaptation?", "doc_id": "2403.03421", "style": "question"}
+{"qid": "q0018", "query": "Enhancing neural network accuracy and robustness in image reconstruction tasks through derivative-based training techniques.", "doc_id": "2310.14045", "style": "description"}
+{"qid": "q0019", "query": "fraud detection benchmarks llms dynamic scenarios", "doc_id": "2502.12904", "style": "keyword"}
+{"qid": "q0020", "query": "How does integrating reinforcement learning improve the optimization of nuclear reactor designs?", "doc_id": "2403.14273", "style": "question"}
+{"qid": "q0021", "query": "Aimed at generating synchronized audio-video content, what research explores advanced techniques for aligning visual and auditory elements across various scenes?", "doc_id": "2503.23377", "style": "description"}
+{"qid": "q0022", "query": "graph dictionary learning gromov-wasserstein divergence", "doc_id": "2102.06555", "style": "keyword"}
+{"qid": "q0023", "query": "What standards should be established for creating effective dialogue systems?", "doc_id": "1903.09025", "style": "question"}
+{"qid": "q0024", "query": "Aiming to enhance image-goal navigation, how can we selectively retain and utilize informative memory components to improve performance?", "doc_id": "2208.09610", "style": "description"}
+{"qid": "q0025", "query": "shuffle model differential privacy summation protocol", "doc_id": "1903.02837", "style": "keyword"}
+{"qid": "q0026", "query": "What approach improves the accuracy of detecting abnormal occupancy grid maps in robotic systems?", "doc_id": "2110.09047", "style": "question"}
+{"qid": "q0027", "query": "A method for accurately estimating cardiac motion using anatomical guidance with minimal labeled data.", "doc_id": "2008.07579", "style": "description"}
+{"qid": "q0028", "query": "medical image synthesis brain MRI segmentation", "doc_id": "1902.09383", "style": "keyword"}
+{"qid": "q0029", "query": "How do adversarial techniques enable the extraction and reuse of sensitive data within deep learning models?", "doc_id": "2311.07389", "style": "question"}
+{"qid": "q0030", "query": "Seeking research exploring fair regression through RKHS, focusing on mean parity fairness and interpretable trade-offs between fairness and accuracy.", "doc_id": "2302.10409", "style": "description"}
+{"qid": "q0031", "query": "logistic bandit pure exploration algorithm", "doc_id": "2410.20640", "style": "keyword"}
+{"qid": "q0032", "query": "What challenges does current research face in improving text summarization quality?", "doc_id": "1807.09532", "style": "question"}
+{"qid": "q0033", "query": "How do methods to enhance the concentration of the likelihood ratio distribution mitigate the bias in variational inference?", "doc_id": "1906.03708", "style": "description"}
+{"qid": "q0034", "query": "video diffusion control signals", "doc_id": "2503.16983", "style": "keyword"}
+{"qid": "q0035", "query": "How does a new method improve feature learning for various machine learning tasks?", "doc_id": "2108.08562", "style": "question"}
+{"qid": "q0036", "query": "Developing a data-driven approach to enable precise and coherent local shape modifications across various object categories.", "doc_id": "2108.02161", "style": "description"}
+{"qid": "q0037", "query": "tree-based agent repositioning learning optimization", "doc_id": "1904.09681", "style": "keyword"}
+{"qid": "q0038", "query": "How can a text-to-image model be adapted to directly manipulate images based on textual prompts?", "doc_id": "2408.00998", "style": "question"}
+{"qid": "q0039", "query": "method to generate diverse synthetic samples for addressing class imbalance in machine learning datasets", "doc_id": "2408.03526", "style": "description"}
+{"qid": "q0040", "query": "impute sparse learning data tensor gan education", "doc_id": "2407.18875", "style": "keyword"}
+{"qid": "q0041", "query": "How does combining Mamba with UNet improve medical image super-resolution?", "doc_id": "2407.05993", "style": "question"}
+{"qid": "q0042", "query": "System for identifying ESG impact types using ensemble learning with various pre-trained language models and feature extraction techniques", "doc_id": "2402.10772", "style": "description"}
+{"qid": "q0043", "query": "multiple medoids clustering methods comparison", "doc_id": "1606.01113", "style": "keyword"}
+{"qid": "q0044", "query": "What datasets and tools accelerate automated prompt refinement for language models?", "doc_id": "2502.18746", "style": "question"}
+{"qid": "q0045", "query": "Finding methods to accurately predict detailed characteristics from aerial images without extensive manual labeling", "doc_id": "1909.06928", "style": "description"}
+{"qid": "q0046", "query": "pointmaps nv synthesis diffusion geometry consistency", "doc_id": "2501.02913", "style": "keyword"}
+{"qid": "q0047", "query": "How do community detection algorithms help in resolving conflicts during table integration?", "doc_id": "2412.00324", "style": "question"}
+{"qid": "q0048", "query": "Finding efficient methods for pose estimation in image-guided procedures using differentiable rendering frameworks and novel loss functions for improved accuracy.", "doc_id": "2308.00214", "style": "description"}
+{"qid": "q0049", "query": "recommender system knowledge distillation challenges evaluation", "doc_id": "2408.14678", "style": "keyword"}
+{"qid": "q0050", "query": "How does deep learning improve the efficiency and accuracy of underwater vehicle calibration?", "doc_id": "2401.12687", "style": "question"}
+{"qid": "q0051", "query": "Discovering precise subgraphs within graphs that significantly influence predictions through advanced node-level interventions.", "doc_id": "2312.07859", "style": "description"}
+{"qid": "q0052", "query": "dependency patterns across languages", "doc_id": "1509.03295", "style": "keyword"}
+{"qid": "q0053", "query": "How does a unified framework improve performance in both semantic segmentation and image synthesis?", "doc_id": "2405.20282", "style": "question"}
+{"qid": "q0054", "query": "Transforming patient journey data into predictive vectors for healthcare analytics using advanced neural networks.", "doc_id": "2009.13252", "style": "description"}
+{"qid": "q0055", "query": "causal machine learning feature importance uncertainty estimation", "doc_id": "1910.12336", "style": "keyword"}
+{"qid": "q0056", "query": "How does feature augmentation on Geodesic curves enhance model performance with limited data?", "doc_id": "2312.03325", "style": "question"}
+{"qid": "q0057", "query": "How can large pre-trained multilingual speech models be effectively fine-tuned for better performance on code-switched speech data?", "doc_id": "2310.07423", "style": "description"}
+{"qid": "q0058", "query": "machine vision challenges adversarial attacks", "doc_id": "1808.01976", "style": "keyword"}
+{"qid": "q0059", "query": "How does ExoMDN efficiently predict exoplanet interior structures using machine learning?", "doc_id": "2306.09002", "style": "question"}
+{"qid": "q0060", "query": "A model to simulate how usage frequency influences word prevalence in evolving language systems, capable of explaining and forecasting lexical patterns.", "doc_id": "2206.11146", "style": "description"}
+{"qid": "q0061", "query": "synthetic media deep learning taxonomy challenges", "doc_id": "2205.05764", "style": "keyword"}
+{"qid": "q0062", "query": "How do enhanced generation techniques improve creativity and fairness in language models?", "doc_id": "2209.12099", "style": "question"}
+{"qid": "q0063", "query": "Developing an adaptive explanation generation system that dynamically identifies and caters to diverse user profiles through machine learning and reinforcement learning techniques.", "doc_id": "2106.12207", "style": "description"}
+{"qid": "q0064", "query": "attention mechanism operator learning PDEs Hilbert spaces normalization", "doc_id": "2105.14995", "style": "keyword"}
+{"qid": "q0065", "query": "How do new optimization techniques ensure accurate causal discovery in diverse data environments?", "doc_id": "2412.11850", "style": "question"}
+{"qid": "q0066", "query": "How do vision language models perform in parsing complex indoor maps for indoor navigation tasks, especially in varying map sizes?", "doc_id": "2409.12842", "style": "description"}
+{"qid": "q0067", "query": "virtual UAV aerial image simulation", "doc_id": "2410.02003", "style": "keyword"}
+{"qid": "q0068", "query": "How does H-PSRO improve convergence and exploitability in heterogeneous team games compared to Team PSRO?", "doc_id": "2410.01575", "style": "question"}
+{"qid": "q0069", "query": "A survey of contemporary face recognition techniques encompassing both classical and modern deep learning approaches.", "doc_id": "1811.00116", "style": "description"}
+{"qid": "q0070", "query": "code evaluation retrieval augmented generability assessment", "doc_id": "2411.05547", "style": "keyword"}
+{"qid": "q0071", "query": "How does promoting less popular items improve recommendation system performance?", "doc_id": "2308.03366", "style": "question"}
+{"qid": "q0072", "query": "A toolkit seeking to simplify the development and deployment of speaker embedding models across various applications and research domains.", "doc_id": "2401.17230", "style": "description"}
+{"qid": "q0073", "query": "improved loss surface optimization methods", "doc_id": "2007.12515", "style": "keyword"}
+{"qid": "q0074", "query": "How does using data-driven preconditioners enhance the convergence of the conjugate gradient method?", "doc_id": "2305.16368", "style": "question"}
+{"qid": "q0075", "query": "Need for inclusive and robust automatic speech recognition systems through diverse speaker representation in large-scale datasets.", "doc_id": "2307.10587", "style": "description"}
+{"qid": "q0076", "query": "fast heuristic MAX FS solutions dense matrices", "doc_id": "2102.05744", "style": "keyword"}
+{"qid": "q0077", "query": "How do different explanation methods perform across various tree-based LTR models?", "doc_id": "2203.02295", "style": "question"}
+{"qid": "q0078", "query": "A model that improves open-domain question answering by selectively attending to crucial terms during the retrieval and reasoning processes.", "doc_id": "1808.09492", "style": "description"}
+{"qid": "q0079", "query": "multiplane model ransac clustering accuracy", "doc_id": "1708.01143", "style": "keyword"}
+{"qid": "q0080", "query": "How does combining sequential and implicit interactions benefit entity recognition and relation extraction?", "doc_id": "2202.07281", "style": "question"}
+{"qid": "q0081", "query": "Method for improving depth consistency and enhancing virtual view synthesis quality across multiple viewpoints in depth imagery.", "doc_id": "2301.11752", "style": "description"}
+{"qid": "q0082", "query": "genotype prediction multi-variant genetics yeast strains", "doc_id": "2111.00108", "style": "keyword"}
+{"qid": "q0083", "query": "How does relaxing mesh cell constraints improve automatic tooth segmentation accuracy?", "doc_id": "2301.10531", "style": "question"}
+{"qid": "q0084", "query": "Seeking studies exploring lifelong learning techniques specifically for improving sentiment analysis across multiple datasets.", "doc_id": "1801.02808", "style": "description"}
+{"qid": "q0085", "query": "cell image analysis variation reduction", "doc_id": "2112.03208", "style": "keyword"}
+{"qid": "q0086", "query": "How do statistical models quantify and interpret uncertainty in MRI-based age prediction?", "doc_id": "2002.10819", "style": "question"}
+{"qid": "q0087", "query": "A novel approach to improve salient object detection in remote sensing images by protecting and utilizing boundary information across multiple feature layers.", "doc_id": "2303.02867", "style": "description"}
+{"qid": "q0088", "query": "3D editing diffusion models sampling dynamics optimization", "doc_id": "2407.11394", "style": "keyword"}
+{"qid": "q0089", "query": "How does the Embedded Characteristic Score (ECS) improve upon existing metrics like FID for assessing image generative models?", "doc_id": "2501.00744", "style": "question"}
+{"qid": "q0090", "query": "Detecting and connecting key points to accurately and efficiently generalize 3D lane detection across diverse global environments.", "doc_id": "2503.23882", "style": "description"}
+{"qid": "q0091", "query": "distributed gnn mini-batch sampling performance enhancement", "doc_id": "2110.08450", "style": "keyword"}
+{"qid": "q0092", "query": "How do deep learning autoencoders help in finding simplified quadratic models for complex dynamical systems?", "doc_id": "2111.12995", "style": "question"}
+{"qid": "q0093", "query": "A system for accurately recognizing seven basic human emotions in facial images using enhanced convolutional neural networks and diverse preprocessing techniques.", "doc_id": "2001.01456", "style": "description"}
+{"qid": "q0094", "query": "predict object dynamics single image physics", "doc_id": "1511.04048", "style": "keyword"}
+{"qid": "q0095", "query": "How does considering user preferences dynamically affect item placement in grid-based recommendation panels?", "doc_id": "2204.04954", "style": "question"}
+{"qid": "q0096", "query": "Exploring how reinforcement learning-enhanced language models can leverage and benefit from wireless networks for improved performance and broader applicability.", "doc_id": "2503.09956", "style": "description"}
+{"qid": "q0097", "query": "quantum discovery neural ode laws discovery", "doc_id": "2110.10721", "style": "keyword"}
+{"qid": "q0098", "query": "How does leveraging a multi-domain dataset improve intent recognition across different conversation contexts?", "doc_id": "2303.09827", "style": "question"}
+{"qid": "q0099", "query": "Efficient online regression using Simple RNNs that match or exceed LSTM performance with reduced training time and computational complexity.", "doc_id": "2005.08948", "style": "description"}
+{"qid": "q0100", "query": "cross-modal person re-id alignment cnn", "doc_id": "2101.08238", "style": "keyword"}
+{"qid": "q0101", "query": "How does Functional Flow Matching improve upon existing methods in generating complex function distributions?", "doc_id": "2305.17209", "style": "question"}
+{"qid": "q0102", "query": "How do diverse perspectives align with automated data labeling using large language models?", "doc_id": "2405.01299", "style": "description"}
+{"qid": "q0103", "query": "object tracking deep features correlation filters hybrid algorithm", "doc_id": "2012.12784", "style": "keyword"}
+{"qid": "q0104", "query": "How does capturing battery aging state and degradation rate improve life prediction accuracy?", "doc_id": "2308.13996", "style": "question"}
+{"qid": "q0105", "query": "Seeking research exploring how to generate distinct yet informative components from paired images through mutual information maximization.", "doc_id": "1912.03915", "style": "description"}
+{"qid": "q0106", "query": "job title datasets industrial occupations", "doc_id": "1910.10495", "style": "keyword"}
+{"qid": "q0107", "query": "How do advanced AI models enhance predictive accuracy in forecasting diverse economic indicators?", "doc_id": "2501.04880", "style": "question"}
+{"qid": "q0108", "query": "A scalable Transformer architecture needed for handling long sequences without assuming sparsity, offering both practical benefits and theoretical guarantees.", "doc_id": "2006.03555", "style": "description"}
+{"qid": "q0109", "query": "end-to-end speech recognition benchmarks diversity", "doc_id": "2210.13352", "style": "keyword"}
+{"qid": "q0110", "query": "How do context-sensitive queries enhance a model's understanding of detailed object descriptions?", "doc_id": "2306.14060", "style": "question"}
+{"qid": "q0111", "query": "Seeking studies that develop survival analysis techniques to estimate treatment effects in censored data using robust adjustment methods.", "doc_id": "2001.09887", "style": "description"}
+{"qid": "q0112", "query": "dynamic fh compression reinforcement learning simulation", "doc_id": "2311.03899", "style": "keyword"}
+{"qid": "q0113", "query": "How does the Pareto set in high-dimensional policy spaces typically appear?", "doc_id": "2406.18924", "style": "question"}
+{"qid": "q0114", "query": "A comprehensive heart sound dataset for automated classification of valvular heart diseases, offering multi-label annotations for enhanced research and clinical applications.", "doc_id": "2409.00724", "style": "description"}
+{"qid": "q0115", "query": "structural equation models model selection constraints", "doc_id": "1807.03527", "style": "keyword"}
+{"qid": "q0116", "query": "How does ArgMed-Agents improve LLMs' ability to provide understandable clinical reasoning explanations?", "doc_id": "2403.06294", "style": "question"}
+{"qid": "q0117", "query": "A framework for creating detailed simulated environments to enhance robotic object detection and tracking performance in dynamic scenarios.", "doc_id": "2305.04282", "style": "description"}
+{"qid": "q0118", "query": "structured latent variable mutual info estimation", "doc_id": "2004.03991", "style": "keyword"}
+{"qid": "q0119", "query": "How do different contextual factors impact the accuracy of crowd mobility predictions?", "doc_id": "2106.16046", "style": "question"}
+{"qid": "q0120", "query": "A fast deep learning framework for temporally consistent video inpainting and completion.", "doc_id": "1905.01639", "style": "description"}
+{"qid": "q0121", "query": "MLM generalization challenges ICL effectiveness", "doc_id": "2402.06599", "style": "keyword"}
+{"qid": "q0122", "query": "How does SurvivalGAN address the unique challenges of generating accurate survival data with censoring issues?", "doc_id": "2302.12749", "style": "question"}
+{"qid": "q0123", "query": "Seeking research that enhances temporal action localization models through advanced training and inference techniques, aiming for higher accuracy metrics.", "doc_id": "2307.02025", "style": "description"}
+{"qid": "q0124", "query": "vehicle location image retrieval segmentation", "doc_id": "2202.01212", "style": "keyword"}
+{"qid": "q0125", "query": "How does distribution change impact the disentanglement of latent variables with non-linear causal relationships?", "doc_id": "2210.13647", "style": "question"}
+{"qid": "q0126", "query": "How can we enhance the decoding efficiency of end-to-end speech recognition systems using CTC outputs without compromising recognition accuracy?", "doc_id": "2501.03257", "style": "description"}
+{"qid": "q0127", "query": "interactive language model reading long texts", "doc_id": "2310.05029", "style": "keyword"}
+{"qid": "q0128", "query": "How does CoAlign improve collaborative 3D object detection despite pose estimation errors?", "doc_id": "2211.07214", "style": "question"}
+{"qid": "q0129", "query": "A novel approach to unsupervised test-time adaptation that leverages domain-specific expertise through a knowledge distillation mechanism with Mixture-of-Experts and transformer aggregation.", "doc_id": "2210.03885", "style": "description"}
+{"qid": "q0130", "query": "occluded object detection metrics robotic tracking", "doc_id": "2012.08419", "style": "keyword"}
+{"qid": "q0131", "query": "How does visual prompting enhance GUI grounding for both general and fine-tuned VLMs?", "doc_id": "2411.13591", "style": "question"}
+{"qid": "q0132", "query": "A novel approach for generating high-quality time-series data that effectively supports complex decision-making processes, improving upon existing generative models.", "doc_id": "2009.12682", "style": "description"}
+{"qid": "q0133", "query": "synthetic child speech generation method", "doc_id": "2311.04313", "style": "keyword"}
+{"qid": "q0134", "query": "How does incorporating discourse units improve conversational machine reading performance?", "doc_id": "2010.01838", "style": "question"}
+{"qid": "q0135", "query": "A hybrid quantum-enhanced approach using transformers and quantum attention mechanisms to improve super-resolution of images efficiently.", "doc_id": "2503.08759", "style": "description"}
+{"qid": "q0136", "query": "optimal droplet generation methods diverse lengthscales rapid bayesian optimization", "doc_id": "2105.13553", "style": "keyword"}
+{"qid": "q0137", "query": "How does density estimation enhance imitation learning efficiency in control tasks?", "doc_id": "2010.09808", "style": "question"}
+{"qid": "q0138", "query": "Need for linguistic formalisms adaptable for automated annotation in large-scale treebank projects", "doc_id": "2210.00394", "style": "description"}
+{"qid": "q0139", "query": "neurological disorders deep learning integration analysis", "doc_id": "2310.03964", "style": "keyword"}
+{"qid": "q0140", "query": "How does automated LiDAR analysis improve archeologists' efficiency in detecting hidden sites?", "doc_id": "2004.02099", "style": "question"}
+{"qid": "q0141", "query": "Training deep models for audio source separation on unlabelled real-world data using natural cues", "doc_id": "1910.11133", "style": "description"}
+{"qid": "q0142", "query": "infrared visible fusion non-subsampled shearlet MCHMM", "doc_id": "2201.10739", "style": "keyword"}
+{"qid": "q0143", "query": "How do optimal market makers benefit from bundling goods in complex scenarios?", "doc_id": "2402.09129", "style": "question"}
+{"qid": "q0144", "query": "Developing a machine learning-based system to generate synthetic data mimicking complex industrial processes for enhancing cybersecurity defenses.", "doc_id": "2410.21574", "style": "description"}
+{"qid": "q0145", "query": "multimodal sentiment analysis toolkit benchmarking framework", "doc_id": "2203.12441", "style": "keyword"}
+{"qid": "q0146", "query": "How does the exponential mechanism adapt to infinite-dimensional data types in statistics?", "doc_id": "1901.10864", "style": "question"}
+{"qid": "q0147", "query": "How can federated deep reinforcement learning accelerate learning for IoT devices in solving complex multi-objective optimization problems?", "doc_id": "2104.11320", "style": "description"}
+{"qid": "q0148", "query": "reinforcement learning distributional methods evaluation", "doc_id": "1710.10044", "style": "keyword"}
+{"qid": "q0149", "query": "What are the common misconceptions about the nature of words in linguistic research?", "doc_id": "2402.12605", "style": "question"}
+{"qid": "q0150", "query": "A comprehensive open-domain medical question-answering dataset across multiple languages seeking advancements in existing AI models.", "doc_id": "2009.13081", "style": "description"}
+{"qid": "q0151", "query": "multiple harmonization outcomes image synthesis", "doc_id": "2407.15481", "style": "keyword"}
+{"qid": "q0152", "query": "How can we efficiently learn and optimize falling rule lists for better binary classification accuracy?", "doc_id": "1710.02572", "style": "question"}
+{"qid": "q0153", "query": "How can incorporating contrastive loss enhance speech emotion recognition by improving feature separability and compactness?", "doc_id": "1910.11174", "style": "description"}
+{"qid": "q0154", "query": "program optimization for probabilistic inference analysis", "doc_id": "2204.06868", "style": "keyword"}
+{"qid": "q0155", "query": "How does NeuDOT improve the resolution and imaging depth of diffuse optical tomography?", "doc_id": "2304.01682", "style": "question"}
+{"qid": "q0156", "query": "A comprehensive Chinese dataset for evaluating advanced mathematical reasoning skills in language models, offering insights into model capabilities across various complexity levels.", "doc_id": "2401.11819", "style": "description"}
+{"qid": "q0157", "query": "ultrasound tongue mapping AI pronunciation training", "doc_id": "1911.09840", "style": "keyword"}
+{"qid": "q0158", "query": "How does adding discontinuities in neural networks enhance their resistance to gradient-based attacks?", "doc_id": "1905.10510", "style": "question"}
+{"qid": "q0159", "query": "A framework for enhancing privacy and efficiency in federated learning for autonomous vehicle networks through reduced data transmission and dynamic resource management.", "doc_id": "2411.06773", "style": "description"}
+{"qid": "q0160", "query": "hybrid lstm resnet dynamics simulation", "doc_id": "2104.14657", "style": "keyword"}
+{"qid": "q0161", "query": "How do enhanced underwater images benefit from using advanced PDE-based techniques?", "doc_id": "1705.04272", "style": "question"}
+{"qid": "q0162", "query": "A novel approach to enhance Random Mutation Hill-Climbing through the integration of multi-armed bandits for improved performance in discrete optimization problems with costly evaluations.", "doc_id": "1606.06041", "style": "description"}
+{"qid": "q0163", "query": "gauge invariant neural networks lattice symmetries equivariance", "doc_id": "2303.11448", "style": "keyword"}
+{"qid": "q0164", "query": "How can recursive modeling help overcome structural barriers to new ideas in AI alignment?", "doc_id": "2504.02058", "style": "question"}
+{"qid": "q0165", "query": "Finding algorithms for reaching collective decisions through iterative processes in judgment aggregation settings, especially for scenarios beyond traditional voting problems.", "doc_id": "1604.06356", "style": "description"}
+{"qid": "q0166", "query": "event argument extraction amr graph neural networks", "doc_id": "2305.19162", "style": "keyword"}
+{"qid": "q0167", "query": "How does MulayCap capture and render dynamic human performances without needing a physical scan?", "doc_id": "2004.05815", "style": "question"}
+{"qid": "q0168", "query": "What comprehensive review explores various techniques to enhance the efficiency of deep learning algorithms beyond traditional hardware optimizations?", "doc_id": "2210.06640", "style": "description"}
+{"qid": "q0169", "query": "diabetic retinopathy domain generalization vision transformers", "doc_id": "2310.17255", "style": "keyword"}
+{"qid": "q0170", "query": "How does using pre-trained monolingual models improve code-switched speech recognition?", "doc_id": "2211.01046", "style": "question"}
+{"qid": "q0171", "query": "How can mutual information be efficiently calculated for high-dimensional state spaces using reduced dimensions and SMC methods?", "doc_id": "2209.11591", "style": "description"}
+{"qid": "q0172", "query": "active manifold analysis high-dimensional functions sensitivity", "doc_id": "1904.13386", "style": "keyword"}
+{"qid": "q0173", "query": "How does combining SDTW with d-vectors improve speaker verification accuracy compared to traditional methods?", "doc_id": "1806.09932", "style": "question"}
+{"qid": "q0174", "query": "Empirical evaluation of subgroup robustness in fair and robust machine learning methods for tabular data, comparing various approaches including tree-based models.", "doc_id": "2211.12703", "style": "description"}
+{"qid": "q0175", "query": "metadata validation biomedical repositories anomalies", "doc_id": "1808.06907", "style": "keyword"}
+{"qid": "q0176", "query": "How does LDES enable seamless conversion of lens distortions across different camera setups?", "doc_id": "2411.16946", "style": "question"}
+{"qid": "q0177", "query": "Developing a novel prompting technique that enhances a language model\u2019s capability to handle mixed textual and tabular data for improved few-shot learning outcomes.", "doc_id": "2309.12669", "style": "description"}
+{"qid": "q0178", "query": "multimodal translation datasets challenges evaluation", "doc_id": "1911.12798", "style": "keyword"}
+{"qid": "q0179", "query": "How does one-shot learning benefit from using a learnet to predict parameters directly?", "doc_id": "1606.05233", "style": "question"}
+{"qid": "q0180", "query": "How can reinforcement learning be used to optimize race-specific performance in facial recognition systems while reducing bias?", "doc_id": "1911.10692", "style": "description"}
+{"qid": "q0181", "query": "weakly supervised instance segmentation training", "doc_id": "1907.01430", "style": "keyword"}
+{"qid": "q0182", "query": "How does applying separable model schemes enhance both the speed and accuracy of QbE speech search?", "doc_id": "2109.08870", "style": "question"}
+{"qid": "q0183", "query": "Enhancing the detection and classification of cybersecurity entities through semantic enrichment of textual inputs using diverse linguistic features.", "doc_id": "2207.00232", "style": "description"}
+{"qid": "q0184", "query": "online task scheduling fairness reinforcement learning", "doc_id": "2008.00207", "style": "keyword"}
+{"qid": "q0185", "query": "How do fine-tuned Transformer models improve factual accuracy in automatic summarization?", "doc_id": "2005.11739", "style": "question"}
+{"qid": "q0186", "query": "Designing an advanced waste management solution for densely populated urban areas to address increasing waste collection challenges", "doc_id": "2303.14436", "style": "description"}
+{"qid": "q0187", "query": "unsupervised tracking diffusion models", "doc_id": "2407.08394", "style": "keyword"}
+{"qid": "q0188", "query": "How do online methods improve solving Extensive Form Correlated Equilibria?", "doc_id": "2212.14317", "style": "question"}
+{"qid": "q0189", "query": "A novel cross-layer ensemble strategy for enhancing the robustness and reliability of deep learning models against adversarial attacks.", "doc_id": "1910.01742", "style": "description"}
+{"qid": "q0190", "query": "non-asymptotic log-likelihood bounds exponential family", "doc_id": "2111.06826", "style": "keyword"}
+{"qid": "q0191", "query": "How do contrastive learning and masked image modeling affect the shape and texture representation in vision transformers?", "doc_id": "2305.00729", "style": "question"}
+{"qid": "q0192", "query": "Seeking studies exploring the enhancement of vision-language model robustness through extensive adversarial pre-training and additional defense mechanisms.", "doc_id": "2501.09446", "style": "description"}
+{"qid": "q0193", "query": "interactive example selection machine teaching", "doc_id": "2009.09723", "style": "keyword"}
+{"qid": "q0194", "query": "How does cognitive synergy manifest among different levels of AI agent architectures?", "doc_id": "1703.04361", "style": "question"}
+{"qid": "q0195", "query": "A comprehensive open-source benchmark for evaluating machine learning-based heuristics on the Maximum Cut problem across different instance sets and evaluation metrics", "doc_id": "2406.11897", "style": "description"}
+{"qid": "q0196", "query": "rice variety detection hyperspectral CNN", "doc_id": "1805.11491", "style": "keyword"}
+{"qid": "q0197", "query": "How do advanced image augmentation techniques enhance animal classification accuracy in wildlife images?", "doc_id": "1907.13037", "style": "question"}
+{"qid": "q0198", "query": "A parallelizable variational autoencoder using state space models for efficient sequence generation and training.", "doc_id": "2407.08415", "style": "description"}
+{"qid": "q0199", "query": "efficient collaborative learning noise mitigation", "doc_id": "2012.10569", "style": "keyword"}
+{"qid": "q0200", "query": "How does HO-Gaussian improve rendering quality in urban scenes with distant and low-textured areas?", "doc_id": "2403.20032", "style": "question"}

@@ -1,6 +1,6 @@
 import json
 import pandas as pd
-from src.make_queries import generate_queries, load_queries, copies_title, is_bad_query, PROMPTS
+from src.make_queries import generate_queries, load_queries, copies_title, is_bad_query, infer_style, PROMPTS
 
 
 class Resp:
@@ -98,3 +98,19 @@ def test_bad_queries_are_skipped(tmp_path):
     generate_queries(make_df(), 3, client, "m", out)
     for line in open(out):
         assert "the paper" not in json.loads(line)["query"]
+
+
+def test_infer_style():
+    assert infer_style("How does feature selection help on large datasets?") == "question"
+    assert infer_style("How do methods to enhance the likelihood ratio mitigate bias") == "question"
+    assert infer_style("video diffusion control signals") == "keyword"
+    assert infer_style("object tracking deep features correlation filters hybrid algorithm") == "keyword"
+    assert infer_style("A novel approach to enhance universal domain adaptation by distinguishing known and unknown samples.") == "description"
+
+
+def test_load_queries_can_relabel(tmp_path):
+    out = str(tmp_path / "q.jsonl")
+    df = make_df()
+    generate_queries(df, 3, StubClient(["video diffusion control signals"]), "m", out)
+    _, _, meta = load_queries(out, relabel=True)
+    assert set(meta.values()) == {"keyword"}
