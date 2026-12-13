@@ -19,7 +19,17 @@ from src.retrievers import BM25, Dense, Reranker, rrf
 RERANK_DEPTH = 50  # how many hybrid candidates the cross-encoder re-sorts
 
 
-def build_systems(df, which, n, device=None):
+def model_tag(path):
+    """Cache-name tag for a model. For a local folder it includes the newest file's timestamp, so a
+    re-trained model never silently reuses the old model's saved embeddings."""
+    if os.path.isdir(path):
+        newest = max(os.path.getmtime(os.path.join(path, f)) for f in os.listdir(path))
+        name = os.path.basename(os.path.normpath(path))
+        return f"{name}-{int(newest)}"
+    return os.path.basename(path)
+
+
+def build_systems(df, which, n, device=None, finetuned=None):
     """Returns {name: search_function}. Each function maps a query to [(doc_index, score)] (top 100)."""
     texts = df["text"].tolist()
     which = set(which)
@@ -43,6 +53,19 @@ def build_systems(df, which, n, device=None):
                 top = reranker.rerank(q, cands[:RERANK_DEPTH], k=RERANK_DEPTH)
                 return top + cands[RERANK_DEPTH:]  # keep the rest so Recall@100 stays comparable
             systems["Hybrid + rerank"] = hybrid_rerank
+        if finetuned:  # same systems again, with the fine-tuned embedding model
+            ft = Dense(texts, model_name=finetuned, cache=f"data/emb_{model_tag(finetuned)}_n{n}.npy", device=device)
+            if "dense" in which:
+                systems["Dense (fine-tuned)"] = lambda q: ft.search(q, 100)
+            hybrid_ft = lambda q: rrf([bm.search(q, 100), ft.search(q, 100)], k=100)
+            if "hybrid" in which:
+                systems["Hybrid (RRF, fine-tuned)"] = hybrid_ft
+            if "rerank" in which:
+                def hybrid_ft_rerank(q):
+                    cands = hybrid_ft(q)
+                    top = reranker.rerank(q, cands[:RERANK_DEPTH], k=RERANK_DEPTH)
+                    return top + cands[RERANK_DEPTH:]
+                systems["Hybrid (fine-tuned) + rerank"] = hybrid_ft_rerank
     return systems
 
 
@@ -81,13 +104,14 @@ def main():
     p.add_argument("--queries", default=None)
     p.add_argument("--systems", default="bm25,dense,hybrid,rerank")
     p.add_argument("--device", default=None)
+    p.add_argument("--finetuned", default=None, help="path to a fine-tuned model folder (adds 3 more systems)")
     p.add_argument("--out", default="results")
     a = p.parse_args()
 
     df = load_arxiv(a.data, max_docs=a.n)
     queries, qrels, meta = load_queries(a.queries or f"data/queries_n{a.n}.jsonl", corpus_ids=df["id"], relabel=True)
     print(f"{len(df)} papers, {len(queries)} queries")
-    systems = build_systems(df, a.systems.split(","), a.n, a.device)
+    systems = build_systems(df, a.systems.split(","), a.n, a.device, a.finetuned)
     table, by_style, pq = run_experiment(df, queries, qrels, meta, systems)
 
     os.makedirs(a.out, exist_ok=True)

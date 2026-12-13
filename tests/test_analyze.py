@@ -40,3 +40,10 @@ def test_disagreements_and_never_found():
 def test_report_builds():
     rep = build_report(make_df())
     assert "Dense (bge-small) vs BM25" in rep and "NO system finds" in rep
+
+
+def test_report_includes_finetuned_comparison():
+    df = make_df()
+    df["rank_Dense (fine-tuned)"] = [1, 1, np.nan, np.nan]
+    rep = build_report(df)
+    assert "Dense (fine-tuned) vs Dense (bge-small)" in rep

@@ -20,6 +20,15 @@ PAIRS = [  # (better-hopefully, baseline)
     ("Hybrid (RRF)", "Dense (bge-small)"),
     ("Hybrid + rerank", "Hybrid (RRF)"),
     ("Hybrid + rerank", "BM25"),
+    ("Dense (fine-tuned)", "Dense (bge-small)"),
+    ("Hybrid (RRF, fine-tuned)", "Hybrid (RRF)"),
+    ("Hybrid (fine-tuned) + rerank", "Hybrid + rerank"),
+]
+DISAGREE_PAIRS = [
+    ("Dense (bge-small)", "BM25"),
+    ("Hybrid (RRF)", "BM25"),
+    ("Hybrid (RRF)", "Dense (bge-small)"),
+    ("Dense (fine-tuned)", "Dense (bge-small)"),
 ]
 
 
@@ -78,7 +87,7 @@ def build_report(df, max_examples=8):
                 lines.append(f"| {better} vs {base} | {name} | {m:+.3f} | [{lo:+.3f}, {hi:+.3f}] | {sig} |")
 
     lines += ["\n## Where do the systems disagree? (correct paper in top 10)\n"]
-    for better, base in PAIRS[:3]:
+    for better, base in DISAGREE_PAIRS:
         if better in systems and base in systems:
             b_only, a_only = disagreements(df, base, better)
             lines.append(f"### {better} vs {base}: {better} wins {len(b_only)} queries, {base} wins {len(a_only)}\n")
