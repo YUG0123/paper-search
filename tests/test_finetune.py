@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 import pytest
-from train.finetune import (QUERY_PREFIX, assert_no_leakage, build_training_pairs, collect_eval_ids,
+from train.finetune import (QUERY_PREFIX, warmup_steps, assert_no_leakage, build_training_pairs, collect_eval_ids,
                             mine_hard_negatives)
 from run_experiments import model_tag
 
@@ -55,3 +55,9 @@ def test_model_tag_changes_when_model_is_retrained(tmp_path):
     os.utime(m / "model.safetensors", (time.time() + 100, time.time() + 100))
     assert model_tag(str(m)) != t1
     assert model_tag("BAAI/bge-small-en-v1.5") == "bge-small-en-v1.5"
+
+
+def test_warmup_steps():
+    assert warmup_steps(20000, 64, 1) == 31       # 313 steps -> 10%
+    assert warmup_steps(10, 64, 1) == 1           # never zero
+    assert warmup_steps(20000, 64, 2) == 62
