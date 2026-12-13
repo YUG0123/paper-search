@@ -1,0 +1,5 @@
+System,Recall@100,MRR@10,NDCG@10,ms/query
+BM25,0.99,0.928,0.937,125.729
+Dense (bge-small),0.98,0.882,0.901,22.983
+Hybrid (RRF),0.985,0.938,0.949,177.197
+Hybrid + rerank,0.985,0.95,0.959,428.551

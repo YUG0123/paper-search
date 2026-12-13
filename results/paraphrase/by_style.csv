@@ -1,0 +1,5 @@
+NDCG@10 by style,description,keyword,question
+BM25,0.784,0.897,0.784
+Dense (bge-small),0.831,0.884,0.836
+Hybrid (RRF),0.877,0.948,0.806
+Hybrid + rerank,0.87,0.946,0.892
