@@ -1,6 +1,6 @@
 import json
 import pandas as pd
-from src.make_queries import generate_queries, load_queries, copies_title
+from src.make_queries import generate_queries, load_queries, copies_title, is_bad_query, PROMPTS
 
 
 class Resp:
@@ -15,6 +15,7 @@ class StubClient:
         self.messages = self
 
     def create(self, **kwargs):
+        self.last_prompt = kwargs["messages"][0]["content"]
         t = self.texts[self.calls % len(self.texts)]
         self.calls += 1
         return Resp(t)
@@ -67,3 +68,33 @@ def test_load_drops_papers_not_in_corpus(tmp_path):
     generate_queries(df, 5, StubClient(["some query"]), "m", out)
     queries, _, _ = load_queries(out, corpus_ids=df["id"][:2])
     assert len(queries) <= 2
+
+
+def test_paraphrase_mode_uses_the_harder_prompt(tmp_path):
+    client = StubClient(["a different wording query"])
+    generate_queries(make_df(), 2, client, "m", str(tmp_path / "q.jsonl"), prompt_template=PROMPTS["paraphrase"])
+    assert "DIFFERENT words" in client.last_prompt
+
+
+def test_default_mode_is_lexical(tmp_path):
+    client = StubClient(["some query"])
+    generate_queries(make_df(), 2, client, "m", str(tmp_path / "q.jsonl"))
+    assert "DIFFERENT words" not in client.last_prompt
+
+
+def test_is_bad_query_catches_self_reference_and_garbage():
+    assert is_bad_query("What new algorithms does the paper provide for adaptation?")
+    assert is_bad_query("What is the regret bound achieved by your algorithm?")
+    assert is_bad_query("How does the proposed method predict properties?")
+    assert is_bad_query("feature_activation_diff_co mitigation robustness")
+    assert not is_bad_query("how to detect unknown samples in domain adaptation")
+    assert not is_bad_query("papers on a paper recommendation system")
+
+
+def test_bad_queries_are_skipped(tmp_path):
+    import json
+    out = str(tmp_path / "q.jsonl")
+    client = StubClient(["What does the paper propose?", "efficient fine tuning of large models"])
+    generate_queries(make_df(), 3, client, "m", out)
+    for line in open(out):
+        assert "the paper" not in json.loads(line)["query"]

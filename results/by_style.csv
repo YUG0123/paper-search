@@ -1,0 +1,2 @@
+NDCG@10 by style,description,keyword,question
+BM25,0.938,0.964,0.911
