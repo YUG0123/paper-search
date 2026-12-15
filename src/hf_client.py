@@ -41,9 +41,16 @@ class HFClient:
         )
         self.messages = self  # so client.messages.create(...) works like the Anthropic client
 
-    def create(self, model=None, max_tokens=80, messages=None, **kwargs):
+    def _generate(self, messages, max_tokens):
         prompt = self.tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
         inputs = self.tok(prompt, return_tensors="pt").to(self.model.device)
         out = self.model.generate(**inputs, max_new_tokens=max_tokens, do_sample=False)
-        text = self.tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
-        return _Response(clean_output(text))
+        return self.tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
+
+    def create(self, model=None, max_tokens=80, messages=None, **kwargs):
+        """Anthropic-style call used for query generation: keeps only the first line."""
+        return _Response(clean_output(self._generate(messages, max_tokens)))
+
+    def generate_text(self, prompt, max_tokens=256):
+        """Raw multi-sentence output, used for RAG answers and judging."""
+        return self._generate([{"role": "user", "content": prompt}], max_tokens).strip()
