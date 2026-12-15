@@ -1,201 +1,601 @@
-qid,style,query,doc_id,rank_BM25,rank_Dense (bge-small),rank_Hybrid (RRF),rank_Hybrid + rerank
-q0001,keyword,image description clarity evaluation dataset,1511.02283,2.0,2.0,1.0,4.0
-q0002,question,How do different optimization techniques affect the accuracy and efficiency of physics-informed neural networks in complex system modeling?,2504.07379,2.0,33.0,6.0,2.0
-q0003,description,Aiming to enhance universal domain adaptation by effectively distinguishing known and unknown samples through their inter-sample relationships.,2207.09280,1.0,1.0,1.0,1.0
-q0004,keyword,ai transfer learning small datasets quality control,2409.10104,1.0,4.0,1.0,1.0
-q0005,question,How does the phasor field method enable accurate NLOS imaging with complex scenarios?,1810.07535,1.0,1.0,1.0,1.0
-q0006,description,Understanding the impact of $L^2$ regularization in deep neural networks through the lens of complexity and non-convex optimization techniques.,1902.02881,1.0,1.0,1.0,1.0
-q0007,keyword,online adaptive control adversarial uncertainty,2308.08138,1.0,1.0,1.0,1.0
-q0008,question,How does incorporating differential privacy affect the accuracy of predicting GI cancer status from histological images?,2502.11329,1.0,1.0,1.0,1.0
-q0009,description,"A novel approach to enhance knowledge graph completion by integrating association rules with graph attention networks, focusing on multi-hop neighbor embeddings.",2011.08431,1.0,1.0,1.0,1.0
-q0010,keyword,glasses image editing framework comparison,2210.14145,1.0,1.0,1.0,1.0
-q0011,question,How does incorporating neural networks improve the accuracy and interpretability of discrete choice models?,2002.00922,1.0,1.0,1.0,1.0
-q0012,description,Identifying and leveraging feature pathway-induced catastrophic overfitting to enhance adversarial robustness without compromising clean sample accuracy.,2402.18211,1.0,1.0,1.0,1.0
-q0013,keyword,early fusion visual qa models analysis,1809.04482,1.0,1.0,1.0,1.0
-q0014,question,How does feature selection improve the performance of machine learning models on large datasets?,2201.06821,66.0,19.0,12.0,7.0
-q0015,question,How do automated guides enhance human-AI collaboration in diverse language tasks?,2504.02965,1.0,1.0,1.0,1.0
-q0016,keyword,weighted sampling bipartite networks similarity estimation,1712.08685,1.0,1.0,1.0,1.0
-q0017,question,How does LEAD effectively distinguish target-private data in source-free domain adaptation?,2403.03421,1.0,1.0,1.0,1.0
-q0018,description,Enhancing neural network accuracy and robustness in image reconstruction tasks through derivative-based training techniques.,2310.14045,1.0,1.0,1.0,1.0
-q0019,keyword,fraud detection benchmarks llms dynamic scenarios,2502.12904,1.0,1.0,1.0,1.0
-q0020,question,How does integrating reinforcement learning improve the optimization of nuclear reactor designs?,2403.14273,1.0,1.0,1.0,1.0
-q0021,question,"Aimed at generating synchronized audio-video content, what research explores advanced techniques for aligning visual and auditory elements across various scenes?",2503.23377,1.0,3.0,1.0,2.0
-q0022,keyword,graph dictionary learning gromov-wasserstein divergence,2102.06555,1.0,1.0,1.0,1.0
-q0023,question,What standards should be established for creating effective dialogue systems?,1903.09025,,2.0,36.0,12.0
-q0024,question,"Aiming to enhance image-goal navigation, how can we selectively retain and utilize informative memory components to improve performance?",2208.09610,1.0,1.0,1.0,1.0
-q0025,keyword,shuffle model differential privacy summation protocol,1903.02837,1.0,1.0,1.0,1.0
-q0026,question,What approach improves the accuracy of detecting abnormal occupancy grid maps in robotic systems?,2110.09047,1.0,1.0,1.0,1.0
-q0027,description,A method for accurately estimating cardiac motion using anatomical guidance with minimal labeled data.,2008.07579,6.0,1.0,3.0,1.0
-q0028,keyword,medical image synthesis brain MRI segmentation,1902.09383,2.0,1.0,1.0,1.0
-q0029,question,How do adversarial techniques enable the extraction and reuse of sensitive data within deep learning models?,2311.07389,,6.0,21.0,11.0
-q0030,description,"Seeking research exploring fair regression through RKHS, focusing on mean parity fairness and interpretable trade-offs between fairness and accuracy.",2302.10409,1.0,1.0,1.0,1.0
-q0031,keyword,logistic bandit pure exploration algorithm,2410.20640,1.0,1.0,1.0,1.0
-q0032,question,What challenges does current research face in improving text summarization quality?,1807.09532,,,,
-q0033,question,How do methods to enhance the concentration of the likelihood ratio distribution mitigate the bias in variational inference?,1906.03708,1.0,1.0,1.0,1.0
-q0034,keyword,video diffusion control signals,2503.16983,1.0,1.0,1.0,1.0
-q0035,question,How does a new method improve feature learning for various machine learning tasks?,2108.08562,,,,
-q0036,description,Developing a data-driven approach to enable precise and coherent local shape modifications across various object categories.,2108.02161,1.0,1.0,1.0,1.0
-q0037,keyword,tree-based agent repositioning learning optimization,1904.09681,1.0,8.0,1.0,1.0
-q0038,question,How can a text-to-image model be adapted to directly manipulate images based on textual prompts?,2408.00998,,18.0,51.0,51.0
-q0039,description,method to generate diverse synthetic samples for addressing class imbalance in machine learning datasets,2408.03526,7.0,4.0,2.0,3.0
-q0040,keyword,impute sparse learning data tensor gan education,2407.18875,1.0,1.0,1.0,1.0
-q0041,question,How does combining Mamba with UNet improve medical image super-resolution?,2407.05993,1.0,1.0,1.0,1.0
-q0042,description,System for identifying ESG impact types using ensemble learning with various pre-trained language models and feature extraction techniques,2402.10772,1.0,1.0,1.0,1.0
-q0043,keyword,multiple medoids clustering methods comparison,1606.01113,1.0,2.0,1.0,1.0
-q0044,question,What datasets and tools accelerate automated prompt refinement for language models?,2502.18746,1.0,1.0,1.0,1.0
-q0045,description,Finding methods to accurately predict detailed characteristics from aerial images without extensive manual labeling,1909.06928,31.0,8.0,5.0,10.0
-q0046,keyword,pointmaps nv synthesis diffusion geometry consistency,2501.02913,1.0,1.0,1.0,1.0
-q0047,question,How do community detection algorithms help in resolving conflicts during table integration?,2412.00324,1.0,5.0,1.0,1.0
-q0048,description,Finding efficient methods for pose estimation in image-guided procedures using differentiable rendering frameworks and novel loss functions for improved accuracy.,2308.00214,1.0,1.0,1.0,1.0
-q0049,keyword,recommender system knowledge distillation challenges evaluation,2408.14678,1.0,2.0,1.0,1.0
-q0050,question,How does deep learning improve the efficiency and accuracy of underwater vehicle calibration?,2401.12687,2.0,1.0,1.0,1.0
-q0051,description,Discovering precise subgraphs within graphs that significantly influence predictions through advanced node-level interventions.,2312.07859,12.0,3.0,1.0,1.0
-q0052,keyword,dependency patterns across languages,1509.03295,6.0,8.0,2.0,3.0
-q0053,question,How does a unified framework improve performance in both semantic segmentation and image synthesis?,2405.20282,1.0,1.0,1.0,1.0
-q0054,description,Transforming patient journey data into predictive vectors for healthcare analytics using advanced neural networks.,2009.13252,1.0,1.0,1.0,1.0
-q0055,keyword,causal machine learning feature importance uncertainty estimation,1910.12336,1.0,1.0,1.0,1.0
-q0056,question,How does feature augmentation on Geodesic curves enhance model performance with limited data?,2312.03325,1.0,1.0,1.0,1.0
-q0057,question,How can large pre-trained multilingual speech models be effectively fine-tuned for better performance on code-switched speech data?,2310.07423,1.0,1.0,1.0,1.0
-q0058,keyword,machine vision challenges adversarial attacks,1808.01976,2.0,3.0,2.0,1.0
-q0059,question,How does ExoMDN efficiently predict exoplanet interior structures using machine learning?,2306.09002,1.0,1.0,1.0,1.0
-q0060,description,"A model to simulate how usage frequency influences word prevalence in evolving language systems, capable of explaining and forecasting lexical patterns.",2206.11146,,17.0,43.0,7.0
-q0061,keyword,synthetic media deep learning taxonomy challenges,2205.05764,1.0,1.0,1.0,1.0
-q0062,question,How do enhanced generation techniques improve creativity and fairness in language models?,2209.12099,1.0,1.0,1.0,1.0
-q0063,description,Developing an adaptive explanation generation system that dynamically identifies and caters to diverse user profiles through machine learning and reinforcement learning techniques.,2106.12207,2.0,1.0,1.0,5.0
-q0064,keyword,attention mechanism operator learning PDEs Hilbert spaces normalization,2105.14995,1.0,1.0,1.0,1.0
-q0065,question,How do new optimization techniques ensure accurate causal discovery in diverse data environments?,2412.11850,21.0,2.0,6.0,1.0
-q0066,question,"How do vision language models perform in parsing complex indoor maps for indoor navigation tasks, especially in varying map sizes?",2409.12842,1.0,1.0,1.0,1.0
-q0067,keyword,virtual UAV aerial image simulation,2410.02003,1.0,1.0,1.0,1.0
-q0068,question,How does H-PSRO improve convergence and exploitability in heterogeneous team games compared to Team PSRO?,2410.01575,1.0,1.0,1.0,1.0
-q0069,description,A survey of contemporary face recognition techniques encompassing both classical and modern deep learning approaches.,1811.00116,12.0,1.0,3.0,2.0
-q0070,keyword,code evaluation retrieval augmented generability assessment,2411.05547,1.0,1.0,1.0,1.0
-q0071,question,How does promoting less popular items improve recommendation system performance?,2308.03366,36.0,1.0,6.0,1.0
-q0072,description,A toolkit seeking to simplify the development and deployment of speaker embedding models across various applications and research domains.,2401.17230,1.0,1.0,1.0,1.0
-q0073,keyword,improved loss surface optimization methods,2007.12515,1.0,9.0,1.0,1.0
-q0074,question,How does using data-driven preconditioners enhance the convergence of the conjugate gradient method?,2305.16368,1.0,1.0,1.0,1.0
-q0075,description,Need for inclusive and robust automatic speech recognition systems through diverse speaker representation in large-scale datasets.,2307.10587,1.0,1.0,1.0,1.0
-q0076,keyword,fast heuristic MAX FS solutions dense matrices,2102.05744,1.0,1.0,1.0,1.0
-q0077,question,How do different explanation methods perform across various tree-based LTR models?,2203.02295,1.0,1.0,1.0,1.0
-q0078,description,A model that improves open-domain question answering by selectively attending to crucial terms during the retrieval and reasoning processes.,1808.09492,1.0,1.0,1.0,1.0
-q0079,keyword,multiplane model ransac clustering accuracy,1708.01143,1.0,1.0,1.0,1.0
-q0080,question,How does combining sequential and implicit interactions benefit entity recognition and relation extraction?,2202.07281,1.0,1.0,1.0,1.0
-q0081,description,Method for improving depth consistency and enhancing virtual view synthesis quality across multiple viewpoints in depth imagery.,2301.11752,1.0,1.0,1.0,1.0
-q0082,keyword,genotype prediction multi-variant genetics yeast strains,2111.00108,1.0,1.0,1.0,1.0
-q0083,question,How does relaxing mesh cell constraints improve automatic tooth segmentation accuracy?,2301.10531,1.0,1.0,1.0,1.0
-q0084,description,Seeking studies exploring lifelong learning techniques specifically for improving sentiment analysis across multiple datasets.,1801.02808,1.0,1.0,1.0,8.0
-q0085,keyword,cell image analysis variation reduction,2112.03208,16.0,6.0,4.0,1.0
-q0086,question,How do statistical models quantify and interpret uncertainty in MRI-based age prediction?,2002.10819,1.0,1.0,1.0,1.0
-q0087,description,A novel approach to improve salient object detection in remote sensing images by protecting and utilizing boundary information across multiple feature layers.,2303.02867,1.0,1.0,1.0,1.0
-q0088,description,3D editing diffusion models sampling dynamics optimization,2407.11394,1.0,3.0,1.0,1.0
-q0089,question,How does the Embedded Characteristic Score (ECS) improve upon existing metrics like FID for assessing image generative models?,2501.00744,1.0,2.0,1.0,1.0
-q0090,description,Detecting and connecting key points to accurately and efficiently generalize 3D lane detection across diverse global environments.,2503.23882,1.0,1.0,1.0,1.0
-q0091,keyword,distributed gnn mini-batch sampling performance enhancement,2110.08450,1.0,1.0,1.0,1.0
-q0092,question,How do deep learning autoencoders help in finding simplified quadratic models for complex dynamical systems?,2111.12995,1.0,1.0,1.0,1.0
-q0093,description,A system for accurately recognizing seven basic human emotions in facial images using enhanced convolutional neural networks and diverse preprocessing techniques.,2001.01456,1.0,1.0,1.0,1.0
-q0094,keyword,predict object dynamics single image physics,1511.04048,2.0,1.0,1.0,1.0
-q0095,question,How does considering user preferences dynamically affect item placement in grid-based recommendation panels?,2204.04954,1.0,1.0,1.0,1.0
-q0096,description,Exploring how reinforcement learning-enhanced language models can leverage and benefit from wireless networks for improved performance and broader applicability.,2503.09956,1.0,1.0,1.0,1.0
-q0097,keyword,quantum discovery neural ode laws discovery,2110.10721,1.0,1.0,1.0,1.0
-q0098,question,How does leveraging a multi-domain dataset improve intent recognition across different conversation contexts?,2303.09827,12.0,1.0,2.0,2.0
-q0099,description,Efficient online regression using Simple RNNs that match or exceed LSTM performance with reduced training time and computational complexity.,2005.08948,1.0,1.0,1.0,1.0
-q0100,keyword,cross-modal person re-id alignment cnn,2101.08238,1.0,1.0,1.0,1.0
-q0101,question,How does Functional Flow Matching improve upon existing methods in generating complex function distributions?,2305.17209,1.0,1.0,1.0,1.0
-q0102,question,How do diverse perspectives align with automated data labeling using large language models?,2405.01299,,1.0,8.0,2.0
-q0103,keyword,object tracking deep features correlation filters hybrid algorithm,2012.12784,1.0,1.0,1.0,2.0
-q0104,question,How does capturing battery aging state and degradation rate improve life prediction accuracy?,2308.13996,1.0,1.0,1.0,1.0
-q0105,description,Seeking research exploring how to generate distinct yet informative components from paired images through mutual information maximization.,1912.03915,8.0,3.0,1.0,1.0
-q0106,keyword,job title datasets industrial occupations,1910.10495,1.0,1.0,1.0,1.0
-q0107,question,How do advanced AI models enhance predictive accuracy in forecasting diverse economic indicators?,2501.04880,,15.0,42.0,3.0
-q0108,description,"A scalable Transformer architecture needed for handling long sequences without assuming sparsity, offering both practical benefits and theoretical guarantees.",2006.03555,1.0,15.0,1.0,1.0
-q0109,keyword,end-to-end speech recognition benchmarks diversity,2210.13352,4.0,1.0,1.0,1.0
-q0110,question,How do context-sensitive queries enhance a model's understanding of detailed object descriptions?,2306.14060,1.0,,11.0,1.0
-q0111,description,Seeking studies that develop survival analysis techniques to estimate treatment effects in censored data using robust adjustment methods.,2001.09887,1.0,1.0,1.0,1.0
-q0112,keyword,dynamic fh compression reinforcement learning simulation,2311.03899,1.0,2.0,1.0,1.0
-q0113,question,How does the Pareto set in high-dimensional policy spaces typically appear?,2406.18924,1.0,3.0,2.0,1.0
-q0114,description,"A comprehensive heart sound dataset for automated classification of valvular heart diseases, offering multi-label annotations for enhanced research and clinical applications.",2409.00724,1.0,1.0,1.0,1.0
-q0115,keyword,structural equation models model selection constraints,1807.03527,1.0,1.0,1.0,1.0
-q0116,question,How does ArgMed-Agents improve LLMs' ability to provide understandable clinical reasoning explanations?,2403.06294,1.0,1.0,1.0,1.0
-q0117,description,A framework for creating detailed simulated environments to enhance robotic object detection and tracking performance in dynamic scenarios.,2305.04282,91.0,18.0,8.0,2.0
-q0118,keyword,structured latent variable mutual info estimation,2004.03991,1.0,1.0,1.0,1.0
-q0119,question,How do different contextual factors impact the accuracy of crowd mobility predictions?,2106.16046,1.0,1.0,1.0,1.0
-q0120,description,A fast deep learning framework for temporally consistent video inpainting and completion.,1905.01639,1.0,1.0,1.0,1.0
-q0121,keyword,MLM generalization challenges ICL effectiveness,2402.06599,1.0,7.0,1.0,1.0
-q0122,question,How does SurvivalGAN address the unique challenges of generating accurate survival data with censoring issues?,2302.12749,1.0,1.0,1.0,1.0
-q0123,description,"Seeking research that enhances temporal action localization models through advanced training and inference techniques, aiming for higher accuracy metrics.",2307.02025,59.0,37.0,17.0,6.0
-q0124,keyword,vehicle location image retrieval segmentation,2202.01212,6.0,1.0,3.0,2.0
-q0125,question,How does distribution change impact the disentanglement of latent variables with non-linear causal relationships?,2210.13647,1.0,1.0,1.0,1.0
-q0126,question,How can we enhance the decoding efficiency of end-to-end speech recognition systems using CTC outputs without compromising recognition accuracy?,2501.03257,1.0,5.0,4.0,1.0
-q0127,keyword,interactive language model reading long texts,2310.05029,1.0,1.0,1.0,1.0
-q0128,question,How does CoAlign improve collaborative 3D object detection despite pose estimation errors?,2211.07214,1.0,1.0,1.0,1.0
-q0129,description,A novel approach to unsupervised test-time adaptation that leverages domain-specific expertise through a knowledge distillation mechanism with Mixture-of-Experts and transformer aggregation.,2210.03885,1.0,1.0,1.0,1.0
-q0130,keyword,occluded object detection metrics robotic tracking,2012.08419,1.0,1.0,1.0,1.0
-q0131,question,How does visual prompting enhance GUI grounding for both general and fine-tuned VLMs?,2411.13591,1.0,1.0,1.0,1.0
-q0132,description,"A novel approach for generating high-quality time-series data that effectively supports complex decision-making processes, improving upon existing generative models.",2009.12682,1.0,2.0,1.0,3.0
-q0133,keyword,synthetic child speech generation method,2311.04313,1.0,1.0,1.0,1.0
-q0134,question,How does incorporating discourse units improve conversational machine reading performance?,2010.01838,1.0,1.0,1.0,1.0
-q0135,description,A hybrid quantum-enhanced approach using transformers and quantum attention mechanisms to improve super-resolution of images efficiently.,2503.08759,1.0,1.0,1.0,2.0
-q0136,keyword,optimal droplet generation methods diverse lengthscales rapid bayesian optimization,2105.13553,1.0,1.0,1.0,1.0
-q0137,question,How does density estimation enhance imitation learning efficiency in control tasks?,2010.09808,1.0,1.0,1.0,1.0
-q0138,description,Need for linguistic formalisms adaptable for automated annotation in large-scale treebank projects,2210.00394,1.0,1.0,1.0,1.0
-q0139,keyword,neurological disorders deep learning integration analysis,2310.03964,1.0,1.0,1.0,1.0
-q0140,question,How does automated LiDAR analysis improve archeologists' efficiency in detecting hidden sites?,2004.02099,1.0,1.0,1.0,1.0
-q0141,description,Training deep models for audio source separation on unlabelled real-world data using natural cues,1910.11133,1.0,1.0,1.0,1.0
-q0142,keyword,infrared visible fusion non-subsampled shearlet MCHMM,2201.10739,1.0,1.0,1.0,1.0
-q0143,question,How do optimal market makers benefit from bundling goods in complex scenarios?,2402.09129,1.0,1.0,1.0,1.0
-q0144,description,Developing a machine learning-based system to generate synthetic data mimicking complex industrial processes for enhancing cybersecurity defenses.,2410.21574,37.0,10.0,5.0,2.0
-q0145,keyword,multimodal sentiment analysis toolkit benchmarking framework,2203.12441,2.0,1.0,1.0,1.0
-q0146,question,How does the exponential mechanism adapt to infinite-dimensional data types in statistics?,1901.10864,1.0,1.0,1.0,1.0
-q0147,question,How can federated deep reinforcement learning accelerate learning for IoT devices in solving complex multi-objective optimization problems?,2104.11320,1.0,1.0,1.0,1.0
-q0148,keyword,reinforcement learning distributional methods evaluation,1710.10044,1.0,1.0,1.0,2.0
-q0149,question,What are the common misconceptions about the nature of words in linguistic research?,2402.12605,33.0,1.0,2.0,1.0
-q0150,description,A comprehensive open-domain medical question-answering dataset across multiple languages seeking advancements in existing AI models.,2009.13081,1.0,1.0,1.0,1.0
-q0151,keyword,multiple harmonization outcomes image synthesis,2407.15481,1.0,1.0,1.0,1.0
-q0152,question,How can we efficiently learn and optimize falling rule lists for better binary classification accuracy?,1710.02572,1.0,1.0,1.0,1.0
-q0153,question,How can incorporating contrastive loss enhance speech emotion recognition by improving feature separability and compactness?,1910.11174,1.0,1.0,1.0,1.0
-q0154,keyword,program optimization for probabilistic inference analysis,2204.06868,2.0,2.0,2.0,2.0
-q0155,question,How does NeuDOT improve the resolution and imaging depth of diffuse optical tomography?,2304.01682,1.0,1.0,1.0,1.0
-q0156,description,"A comprehensive Chinese dataset for evaluating advanced mathematical reasoning skills in language models, offering insights into model capabilities across various complexity levels.",2401.11819,2.0,1.0,2.0,1.0
-q0157,keyword,ultrasound tongue mapping AI pronunciation training,1911.09840,1.0,1.0,1.0,1.0
-q0158,question,How does adding discontinuities in neural networks enhance their resistance to gradient-based attacks?,1905.10510,1.0,2.0,1.0,1.0
-q0159,description,A framework for enhancing privacy and efficiency in federated learning for autonomous vehicle networks through reduced data transmission and dynamic resource management.,2411.06773,2.0,5.0,1.0,1.0
-q0160,keyword,hybrid lstm resnet dynamics simulation,2104.14657,1.0,28.0,1.0,1.0
-q0161,question,How do enhanced underwater images benefit from using advanced PDE-based techniques?,1705.04272,,1.0,33.0,1.0
-q0162,description,A novel approach to enhance Random Mutation Hill-Climbing through the integration of multi-armed bandits for improved performance in discrete optimization problems with costly evaluations.,1606.06041,1.0,1.0,1.0,1.0
-q0163,keyword,gauge invariant neural networks lattice symmetries equivariance,2303.11448,1.0,1.0,1.0,1.0
-q0164,question,How can recursive modeling help overcome structural barriers to new ideas in AI alignment?,2504.02058,1.0,6.0,1.0,1.0
-q0165,description,"Finding algorithms for reaching collective decisions through iterative processes in judgment aggregation settings, especially for scenarios beyond traditional voting problems.",1604.06356,1.0,1.0,1.0,1.0
-q0166,keyword,event argument extraction amr graph neural networks,2305.19162,1.0,1.0,1.0,1.0
-q0167,question,How does MulayCap capture and render dynamic human performances without needing a physical scan?,2004.05815,1.0,1.0,1.0,1.0
-q0168,question,What comprehensive review explores various techniques to enhance the efficiency of deep learning algorithms beyond traditional hardware optimizations?,2210.06640,98.0,2.0,5.0,6.0
-q0169,keyword,diabetic retinopathy domain generalization vision transformers,2310.17255,1.0,1.0,1.0,1.0
-q0170,question,How does using pre-trained monolingual models improve code-switched speech recognition?,2211.01046,4.0,2.0,3.0,2.0
-q0171,question,How can mutual information be efficiently calculated for high-dimensional state spaces using reduced dimensions and SMC methods?,2209.11591,1.0,2.0,1.0,1.0
-q0172,keyword,active manifold analysis high-dimensional functions sensitivity,1904.13386,1.0,1.0,1.0,1.0
-q0173,question,How does combining SDTW with d-vectors improve speaker verification accuracy compared to traditional methods?,1806.09932,1.0,1.0,1.0,1.0
-q0174,description,"Empirical evaluation of subgroup robustness in fair and robust machine learning methods for tabular data, comparing various approaches including tree-based models.",2211.12703,1.0,1.0,1.0,1.0
-q0175,keyword,metadata validation biomedical repositories anomalies,1808.06907,2.0,1.0,2.0,1.0
-q0176,question,How does LDES enable seamless conversion of lens distortions across different camera setups?,2411.16946,1.0,1.0,1.0,1.0
-q0177,description,Developing a novel prompting technique that enhances a language model’s capability to handle mixed textual and tabular data for improved few-shot learning outcomes.,2309.12669,,7.0,25.0,10.0
-q0178,keyword,multimodal translation datasets challenges evaluation,1911.12798,1.0,1.0,1.0,1.0
-q0179,question,How does one-shot learning benefit from using a learnet to predict parameters directly?,1606.05233,1.0,1.0,1.0,1.0
-q0180,question,How can reinforcement learning be used to optimize race-specific performance in facial recognition systems while reducing bias?,1911.10692,5.0,1.0,2.0,1.0
-q0181,keyword,weakly supervised instance segmentation training,1907.01430,11.0,1.0,3.0,31.0
-q0182,question,How does applying separable model schemes enhance both the speed and accuracy of QbE speech search?,2109.08870,1.0,1.0,1.0,1.0
-q0183,description,Enhancing the detection and classification of cybersecurity entities through semantic enrichment of textual inputs using diverse linguistic features.,2207.00232,1.0,1.0,1.0,1.0
-q0184,keyword,online task scheduling fairness reinforcement learning,2008.00207,1.0,1.0,1.0,1.0
-q0185,question,How do fine-tuned Transformer models improve factual accuracy in automatic summarization?,2005.11739,2.0,1.0,1.0,1.0
-q0186,description,Designing an advanced waste management solution for densely populated urban areas to address increasing waste collection challenges,2303.14436,1.0,1.0,1.0,1.0
-q0187,keyword,unsupervised tracking diffusion models,2407.08394,1.0,1.0,1.0,1.0
-q0188,question,How do online methods improve solving Extensive Form Correlated Equilibria?,2212.14317,1.0,1.0,1.0,1.0
-q0189,description,A novel cross-layer ensemble strategy for enhancing the robustness and reliability of deep learning models against adversarial attacks.,1910.01742,4.0,1.0,1.0,3.0
-q0190,keyword,non-asymptotic log-likelihood bounds exponential family,2111.06826,1.0,1.0,1.0,1.0
-q0191,question,How do contrastive learning and masked image modeling affect the shape and texture representation in vision transformers?,2305.00729,1.0,1.0,1.0,1.0
-q0192,description,Seeking studies exploring the enhancement of vision-language model robustness through extensive adversarial pre-training and additional defense mechanisms.,2501.09446,1.0,1.0,1.0,1.0
-q0193,keyword,interactive example selection machine teaching,2009.09723,2.0,2.0,2.0,1.0
-q0194,question,How does cognitive synergy manifest among different levels of AI agent architectures?,1703.04361,1.0,1.0,1.0,1.0
-q0195,description,A comprehensive open-source benchmark for evaluating machine learning-based heuristics on the Maximum Cut problem across different instance sets and evaluation metrics,2406.11897,1.0,1.0,1.0,1.0
-q0196,keyword,rice variety detection hyperspectral CNN,1805.11491,1.0,1.0,1.0,1.0
-q0197,question,How do advanced image augmentation techniques enhance animal classification accuracy in wildlife images?,1907.13037,56.0,1.0,10.0,1.0
-q0198,description,A parallelizable variational autoencoder using state space models for efficient sequence generation and training.,2407.08415,1.0,1.0,1.0,1.0
-q0199,keyword,efficient collaborative learning noise mitigation,2012.10569,1.0,1.0,1.0,1.0
-q0200,question,How does HO-Gaussian improve rendering quality in urban scenes with distant and low-textured areas?,2403.20032,1.0,1.0,1.0,1.0
+qid,style,query,doc_id,rank_BM25,rank_Dense (bge-small),rank_Hybrid (RRF),rank_Hybrid + rerank,rank_Dense (fine-tuned),"rank_Hybrid (RRF, fine-tuned)",rank_Hybrid (fine-tuned) + rerank
+q0001,keyword,image description clarity evaluation dataset,1511.02283,2.0,2.0,1.0,4.0,3.0,2.0,4.0
+q0002,question,How do different optimization techniques affect the accuracy and efficiency of physics-informed neural networks in complex system modeling?,2504.07379,2.0,33.0,6.0,2.0,45.0,15.0,2.0
+q0003,description,Aiming to enhance universal domain adaptation by effectively distinguishing known and unknown samples through their inter-sample relationships.,2207.09280,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0004,keyword,ai transfer learning small datasets quality control,2409.10104,1.0,4.0,1.0,1.0,1.0,1.0,1.0
+q0005,question,How does the phasor field method enable accurate NLOS imaging with complex scenarios?,1810.07535,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0006,description,Understanding the impact of $L^2$ regularization in deep neural networks through the lens of complexity and non-convex optimization techniques.,1902.02881,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0007,keyword,online adaptive control adversarial uncertainty,2308.08138,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0008,question,How does incorporating differential privacy affect the accuracy of predicting GI cancer status from histological images?,2502.11329,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0009,description,"A novel approach to enhance knowledge graph completion by integrating association rules with graph attention networks, focusing on multi-hop neighbor embeddings.",2011.08431,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0010,keyword,glasses image editing framework comparison,2210.14145,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0011,question,How does incorporating neural networks improve the accuracy and interpretability of discrete choice models?,2002.00922,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0012,description,Identifying and leveraging feature pathway-induced catastrophic overfitting to enhance adversarial robustness without compromising clean sample accuracy.,2402.18211,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0013,keyword,early fusion visual qa models analysis,1809.04482,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0014,question,How does feature selection improve the performance of machine learning models on large datasets?,2201.06821,66.0,19.0,12.0,7.0,6.0,11.0,7.0
+q0015,question,How do automated guides enhance human-AI collaboration in diverse language tasks?,2504.02965,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0016,keyword,weighted sampling bipartite networks similarity estimation,1712.08685,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0017,question,How does LEAD effectively distinguish target-private data in source-free domain adaptation?,2403.03421,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0018,description,Enhancing neural network accuracy and robustness in image reconstruction tasks through derivative-based training techniques.,2310.14045,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0019,keyword,fraud detection benchmarks llms dynamic scenarios,2502.12904,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0020,question,How does integrating reinforcement learning improve the optimization of nuclear reactor designs?,2403.14273,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0021,question,"Aimed at generating synchronized audio-video content, what research explores advanced techniques for aligning visual and auditory elements across various scenes?",2503.23377,1.0,3.0,1.0,2.0,3.0,1.0,2.0
+q0022,keyword,graph dictionary learning gromov-wasserstein divergence,2102.06555,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0023,question,What standards should be established for creating effective dialogue systems?,1903.09025,,2.0,36.0,12.0,1.0,33.0,11.0
+q0024,question,"Aiming to enhance image-goal navigation, how can we selectively retain and utilize informative memory components to improve performance?",2208.09610,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0025,keyword,shuffle model differential privacy summation protocol,1903.02837,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0026,question,What approach improves the accuracy of detecting abnormal occupancy grid maps in robotic systems?,2110.09047,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0027,description,A method for accurately estimating cardiac motion using anatomical guidance with minimal labeled data.,2008.07579,6.0,1.0,3.0,1.0,1.0,4.0,1.0
+q0028,keyword,medical image synthesis brain MRI segmentation,1902.09383,2.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0029,question,How do adversarial techniques enable the extraction and reuse of sensitive data within deep learning models?,2311.07389,,6.0,21.0,11.0,2.0,11.0,7.0
+q0030,description,"Seeking research exploring fair regression through RKHS, focusing on mean parity fairness and interpretable trade-offs between fairness and accuracy.",2302.10409,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0031,keyword,logistic bandit pure exploration algorithm,2410.20640,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0032,question,What challenges does current research face in improving text summarization quality?,1807.09532,,,,,,,
+q0033,question,How do methods to enhance the concentration of the likelihood ratio distribution mitigate the bias in variational inference?,1906.03708,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0034,keyword,video diffusion control signals,2503.16983,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0035,question,How does a new method improve feature learning for various machine learning tasks?,2108.08562,,,,,92.0,,
+q0036,description,Developing a data-driven approach to enable precise and coherent local shape modifications across various object categories.,2108.02161,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0037,keyword,tree-based agent repositioning learning optimization,1904.09681,1.0,8.0,1.0,1.0,4.0,1.0,1.0
+q0038,question,How can a text-to-image model be adapted to directly manipulate images based on textual prompts?,2408.00998,,18.0,51.0,51.0,27.0,62.0,62.0
+q0039,description,method to generate diverse synthetic samples for addressing class imbalance in machine learning datasets,2408.03526,7.0,4.0,2.0,3.0,2.0,2.0,3.0
+q0040,keyword,impute sparse learning data tensor gan education,2407.18875,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0041,question,How does combining Mamba with UNet improve medical image super-resolution?,2407.05993,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0042,description,System for identifying ESG impact types using ensemble learning with various pre-trained language models and feature extraction techniques,2402.10772,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0043,keyword,multiple medoids clustering methods comparison,1606.01113,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0044,question,What datasets and tools accelerate automated prompt refinement for language models?,2502.18746,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0045,description,Finding methods to accurately predict detailed characteristics from aerial images without extensive manual labeling,1909.06928,31.0,8.0,5.0,10.0,6.0,5.0,14.0
+q0046,keyword,pointmaps nv synthesis diffusion geometry consistency,2501.02913,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0047,question,How do community detection algorithms help in resolving conflicts during table integration?,2412.00324,1.0,5.0,1.0,1.0,2.0,1.0,1.0
+q0048,description,Finding efficient methods for pose estimation in image-guided procedures using differentiable rendering frameworks and novel loss functions for improved accuracy.,2308.00214,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0049,keyword,recommender system knowledge distillation challenges evaluation,2408.14678,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0050,question,How does deep learning improve the efficiency and accuracy of underwater vehicle calibration?,2401.12687,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0051,description,Discovering precise subgraphs within graphs that significantly influence predictions through advanced node-level interventions.,2312.07859,12.0,3.0,1.0,1.0,14.0,5.0,1.0
+q0052,keyword,dependency patterns across languages,1509.03295,6.0,8.0,2.0,3.0,5.0,2.0,3.0
+q0053,question,How does a unified framework improve performance in both semantic segmentation and image synthesis?,2405.20282,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0054,description,Transforming patient journey data into predictive vectors for healthcare analytics using advanced neural networks.,2009.13252,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0055,keyword,causal machine learning feature importance uncertainty estimation,1910.12336,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0056,question,How does feature augmentation on Geodesic curves enhance model performance with limited data?,2312.03325,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0057,question,How can large pre-trained multilingual speech models be effectively fine-tuned for better performance on code-switched speech data?,2310.07423,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0058,keyword,machine vision challenges adversarial attacks,1808.01976,2.0,3.0,2.0,1.0,2.0,2.0,1.0
+q0059,question,How does ExoMDN efficiently predict exoplanet interior structures using machine learning?,2306.09002,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0060,description,"A model to simulate how usage frequency influences word prevalence in evolving language systems, capable of explaining and forecasting lexical patterns.",2206.11146,,17.0,43.0,7.0,26.0,56.0,56.0
+q0061,keyword,synthetic media deep learning taxonomy challenges,2205.05764,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0062,question,How do enhanced generation techniques improve creativity and fairness in language models?,2209.12099,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0063,description,Developing an adaptive explanation generation system that dynamically identifies and caters to diverse user profiles through machine learning and reinforcement learning techniques.,2106.12207,2.0,1.0,1.0,5.0,1.0,1.0,6.0
+q0064,keyword,attention mechanism operator learning PDEs Hilbert spaces normalization,2105.14995,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0065,question,How do new optimization techniques ensure accurate causal discovery in diverse data environments?,2412.11850,21.0,2.0,6.0,1.0,3.0,6.0,1.0
+q0066,question,"How do vision language models perform in parsing complex indoor maps for indoor navigation tasks, especially in varying map sizes?",2409.12842,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0067,keyword,virtual UAV aerial image simulation,2410.02003,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0068,question,How does H-PSRO improve convergence and exploitability in heterogeneous team games compared to Team PSRO?,2410.01575,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0069,description,A survey of contemporary face recognition techniques encompassing both classical and modern deep learning approaches.,1811.00116,12.0,1.0,3.0,2.0,1.0,3.0,2.0
+q0070,keyword,code evaluation retrieval augmented generability assessment,2411.05547,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0071,question,How does promoting less popular items improve recommendation system performance?,2308.03366,36.0,1.0,6.0,1.0,1.0,5.0,1.0
+q0072,description,A toolkit seeking to simplify the development and deployment of speaker embedding models across various applications and research domains.,2401.17230,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0073,keyword,improved loss surface optimization methods,2007.12515,1.0,9.0,1.0,1.0,1.0,1.0,1.0
+q0074,question,How does using data-driven preconditioners enhance the convergence of the conjugate gradient method?,2305.16368,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0075,description,Need for inclusive and robust automatic speech recognition systems through diverse speaker representation in large-scale datasets.,2307.10587,1.0,1.0,1.0,1.0,5.0,1.0,1.0
+q0076,keyword,fast heuristic MAX FS solutions dense matrices,2102.05744,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0077,question,How do different explanation methods perform across various tree-based LTR models?,2203.02295,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0078,description,A model that improves open-domain question answering by selectively attending to crucial terms during the retrieval and reasoning processes.,1808.09492,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0079,keyword,multiplane model ransac clustering accuracy,1708.01143,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0080,question,How does combining sequential and implicit interactions benefit entity recognition and relation extraction?,2202.07281,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0081,description,Method for improving depth consistency and enhancing virtual view synthesis quality across multiple viewpoints in depth imagery.,2301.11752,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0082,keyword,genotype prediction multi-variant genetics yeast strains,2111.00108,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0083,question,How does relaxing mesh cell constraints improve automatic tooth segmentation accuracy?,2301.10531,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0084,description,Seeking studies exploring lifelong learning techniques specifically for improving sentiment analysis across multiple datasets.,1801.02808,1.0,1.0,1.0,8.0,1.0,1.0,7.0
+q0085,keyword,cell image analysis variation reduction,2112.03208,16.0,6.0,4.0,1.0,22.0,13.0,1.0
+q0086,question,How do statistical models quantify and interpret uncertainty in MRI-based age prediction?,2002.10819,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0087,description,A novel approach to improve salient object detection in remote sensing images by protecting and utilizing boundary information across multiple feature layers.,2303.02867,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0088,description,3D editing diffusion models sampling dynamics optimization,2407.11394,1.0,3.0,1.0,1.0,7.0,2.0,1.0
+q0089,question,How does the Embedded Characteristic Score (ECS) improve upon existing metrics like FID for assessing image generative models?,2501.00744,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0090,description,Detecting and connecting key points to accurately and efficiently generalize 3D lane detection across diverse global environments.,2503.23882,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0091,keyword,distributed gnn mini-batch sampling performance enhancement,2110.08450,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0092,question,How do deep learning autoencoders help in finding simplified quadratic models for complex dynamical systems?,2111.12995,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0093,description,A system for accurately recognizing seven basic human emotions in facial images using enhanced convolutional neural networks and diverse preprocessing techniques.,2001.01456,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0094,keyword,predict object dynamics single image physics,1511.04048,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0095,question,How does considering user preferences dynamically affect item placement in grid-based recommendation panels?,2204.04954,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0096,description,Exploring how reinforcement learning-enhanced language models can leverage and benefit from wireless networks for improved performance and broader applicability.,2503.09956,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0097,keyword,quantum discovery neural ode laws discovery,2110.10721,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0098,question,How does leveraging a multi-domain dataset improve intent recognition across different conversation contexts?,2303.09827,12.0,1.0,2.0,2.0,4.0,5.0,2.0
+q0099,description,Efficient online regression using Simple RNNs that match or exceed LSTM performance with reduced training time and computational complexity.,2005.08948,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0100,keyword,cross-modal person re-id alignment cnn,2101.08238,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0101,question,How does Functional Flow Matching improve upon existing methods in generating complex function distributions?,2305.17209,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0102,question,How do diverse perspectives align with automated data labeling using large language models?,2405.01299,,1.0,8.0,2.0,1.0,12.0,1.0
+q0103,keyword,object tracking deep features correlation filters hybrid algorithm,2012.12784,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+q0104,question,How does capturing battery aging state and degradation rate improve life prediction accuracy?,2308.13996,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0105,description,Seeking research exploring how to generate distinct yet informative components from paired images through mutual information maximization.,1912.03915,8.0,3.0,1.0,1.0,1.0,1.0,1.0
+q0106,keyword,job title datasets industrial occupations,1910.10495,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0107,question,How do advanced AI models enhance predictive accuracy in forecasting diverse economic indicators?,2501.04880,,15.0,42.0,3.0,12.0,38.0,3.0
+q0108,description,"A scalable Transformer architecture needed for handling long sequences without assuming sparsity, offering both practical benefits and theoretical guarantees.",2006.03555,1.0,15.0,1.0,1.0,16.0,1.0,1.0
+q0109,keyword,end-to-end speech recognition benchmarks diversity,2210.13352,4.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0110,question,How do context-sensitive queries enhance a model's understanding of detailed object descriptions?,2306.14060,1.0,,11.0,1.0,13.0,1.0,1.0
+q0111,description,Seeking studies that develop survival analysis techniques to estimate treatment effects in censored data using robust adjustment methods.,2001.09887,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0112,keyword,dynamic fh compression reinforcement learning simulation,2311.03899,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0113,question,How does the Pareto set in high-dimensional policy spaces typically appear?,2406.18924,1.0,3.0,2.0,1.0,1.0,1.0,1.0
+q0114,description,"A comprehensive heart sound dataset for automated classification of valvular heart diseases, offering multi-label annotations for enhanced research and clinical applications.",2409.00724,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0115,keyword,structural equation models model selection constraints,1807.03527,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0116,question,How does ArgMed-Agents improve LLMs' ability to provide understandable clinical reasoning explanations?,2403.06294,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0117,description,A framework for creating detailed simulated environments to enhance robotic object detection and tracking performance in dynamic scenarios.,2305.04282,91.0,18.0,8.0,2.0,5.0,16.0,2.0
+q0118,keyword,structured latent variable mutual info estimation,2004.03991,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0119,question,How do different contextual factors impact the accuracy of crowd mobility predictions?,2106.16046,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0120,description,A fast deep learning framework for temporally consistent video inpainting and completion.,1905.01639,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0121,keyword,MLM generalization challenges ICL effectiveness,2402.06599,1.0,7.0,1.0,1.0,3.0,1.0,1.0
+q0122,question,How does SurvivalGAN address the unique challenges of generating accurate survival data with censoring issues?,2302.12749,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0123,description,"Seeking research that enhances temporal action localization models through advanced training and inference techniques, aiming for higher accuracy metrics.",2307.02025,59.0,37.0,17.0,6.0,14.0,15.0,6.0
+q0124,keyword,vehicle location image retrieval segmentation,2202.01212,6.0,1.0,3.0,2.0,1.0,3.0,2.0
+q0125,question,How does distribution change impact the disentanglement of latent variables with non-linear causal relationships?,2210.13647,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0126,question,How can we enhance the decoding efficiency of end-to-end speech recognition systems using CTC outputs without compromising recognition accuracy?,2501.03257,1.0,5.0,4.0,1.0,10.0,4.0,1.0
+q0127,keyword,interactive language model reading long texts,2310.05029,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0128,question,How does CoAlign improve collaborative 3D object detection despite pose estimation errors?,2211.07214,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0129,description,A novel approach to unsupervised test-time adaptation that leverages domain-specific expertise through a knowledge distillation mechanism with Mixture-of-Experts and transformer aggregation.,2210.03885,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0130,keyword,occluded object detection metrics robotic tracking,2012.08419,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0131,question,How does visual prompting enhance GUI grounding for both general and fine-tuned VLMs?,2411.13591,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0132,description,"A novel approach for generating high-quality time-series data that effectively supports complex decision-making processes, improving upon existing generative models.",2009.12682,1.0,2.0,1.0,3.0,2.0,1.0,3.0
+q0133,keyword,synthetic child speech generation method,2311.04313,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0134,question,How does incorporating discourse units improve conversational machine reading performance?,2010.01838,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0135,description,A hybrid quantum-enhanced approach using transformers and quantum attention mechanisms to improve super-resolution of images efficiently.,2503.08759,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+q0136,keyword,optimal droplet generation methods diverse lengthscales rapid bayesian optimization,2105.13553,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0137,question,How does density estimation enhance imitation learning efficiency in control tasks?,2010.09808,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0138,description,Need for linguistic formalisms adaptable for automated annotation in large-scale treebank projects,2210.00394,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0139,keyword,neurological disorders deep learning integration analysis,2310.03964,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0140,question,How does automated LiDAR analysis improve archeologists' efficiency in detecting hidden sites?,2004.02099,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0141,description,Training deep models for audio source separation on unlabelled real-world data using natural cues,1910.11133,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0142,keyword,infrared visible fusion non-subsampled shearlet MCHMM,2201.10739,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0143,question,How do optimal market makers benefit from bundling goods in complex scenarios?,2402.09129,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0144,description,Developing a machine learning-based system to generate synthetic data mimicking complex industrial processes for enhancing cybersecurity defenses.,2410.21574,37.0,10.0,5.0,2.0,3.0,6.0,3.0
+q0145,keyword,multimodal sentiment analysis toolkit benchmarking framework,2203.12441,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0146,question,How does the exponential mechanism adapt to infinite-dimensional data types in statistics?,1901.10864,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0147,question,How can federated deep reinforcement learning accelerate learning for IoT devices in solving complex multi-objective optimization problems?,2104.11320,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0148,keyword,reinforcement learning distributional methods evaluation,1710.10044,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+q0149,question,What are the common misconceptions about the nature of words in linguistic research?,2402.12605,33.0,1.0,2.0,1.0,1.0,4.0,1.0
+q0150,description,A comprehensive open-domain medical question-answering dataset across multiple languages seeking advancements in existing AI models.,2009.13081,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0151,keyword,multiple harmonization outcomes image synthesis,2407.15481,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0152,question,How can we efficiently learn and optimize falling rule lists for better binary classification accuracy?,1710.02572,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0153,question,How can incorporating contrastive loss enhance speech emotion recognition by improving feature separability and compactness?,1910.11174,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0154,keyword,program optimization for probabilistic inference analysis,2204.06868,2.0,2.0,2.0,2.0,1.0,1.0,2.0
+q0155,question,How does NeuDOT improve the resolution and imaging depth of diffuse optical tomography?,2304.01682,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0156,description,"A comprehensive Chinese dataset for evaluating advanced mathematical reasoning skills in language models, offering insights into model capabilities across various complexity levels.",2401.11819,2.0,1.0,2.0,1.0,1.0,1.0,1.0
+q0157,keyword,ultrasound tongue mapping AI pronunciation training,1911.09840,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0158,question,How does adding discontinuities in neural networks enhance their resistance to gradient-based attacks?,1905.10510,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0159,description,A framework for enhancing privacy and efficiency in federated learning for autonomous vehicle networks through reduced data transmission and dynamic resource management.,2411.06773,2.0,5.0,1.0,1.0,1.0,2.0,1.0
+q0160,keyword,hybrid lstm resnet dynamics simulation,2104.14657,1.0,28.0,1.0,1.0,1.0,1.0,1.0
+q0161,question,How do enhanced underwater images benefit from using advanced PDE-based techniques?,1705.04272,,1.0,33.0,1.0,1.0,29.0,1.0
+q0162,description,A novel approach to enhance Random Mutation Hill-Climbing through the integration of multi-armed bandits for improved performance in discrete optimization problems with costly evaluations.,1606.06041,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0163,keyword,gauge invariant neural networks lattice symmetries equivariance,2303.11448,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0164,question,How can recursive modeling help overcome structural barriers to new ideas in AI alignment?,2504.02058,1.0,6.0,1.0,1.0,2.0,1.0,1.0
+q0165,description,"Finding algorithms for reaching collective decisions through iterative processes in judgment aggregation settings, especially for scenarios beyond traditional voting problems.",1604.06356,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0166,keyword,event argument extraction amr graph neural networks,2305.19162,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0167,question,How does MulayCap capture and render dynamic human performances without needing a physical scan?,2004.05815,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0168,question,What comprehensive review explores various techniques to enhance the efficiency of deep learning algorithms beyond traditional hardware optimizations?,2210.06640,98.0,2.0,5.0,6.0,2.0,7.0,6.0
+q0169,keyword,diabetic retinopathy domain generalization vision transformers,2310.17255,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0170,question,How does using pre-trained monolingual models improve code-switched speech recognition?,2211.01046,4.0,2.0,3.0,2.0,2.0,3.0,2.0
+q0171,question,How can mutual information be efficiently calculated for high-dimensional state spaces using reduced dimensions and SMC methods?,2209.11591,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0172,keyword,active manifold analysis high-dimensional functions sensitivity,1904.13386,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0173,question,How does combining SDTW with d-vectors improve speaker verification accuracy compared to traditional methods?,1806.09932,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0174,description,"Empirical evaluation of subgroup robustness in fair and robust machine learning methods for tabular data, comparing various approaches including tree-based models.",2211.12703,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0175,keyword,metadata validation biomedical repositories anomalies,1808.06907,2.0,1.0,2.0,1.0,1.0,2.0,1.0
+q0176,question,How does LDES enable seamless conversion of lens distortions across different camera setups?,2411.16946,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0177,description,Developing a novel prompting technique that enhances a language model’s capability to handle mixed textual and tabular data for improved few-shot learning outcomes.,2309.12669,,7.0,25.0,10.0,29.0,59.0,59.0
+q0178,keyword,multimodal translation datasets challenges evaluation,1911.12798,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0179,question,How does one-shot learning benefit from using a learnet to predict parameters directly?,1606.05233,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0180,question,How can reinforcement learning be used to optimize race-specific performance in facial recognition systems while reducing bias?,1911.10692,5.0,1.0,2.0,1.0,1.0,2.0,1.0
+q0181,keyword,weakly supervised instance segmentation training,1907.01430,11.0,1.0,3.0,31.0,1.0,4.0,30.0
+q0182,question,How does applying separable model schemes enhance both the speed and accuracy of QbE speech search?,2109.08870,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0183,description,Enhancing the detection and classification of cybersecurity entities through semantic enrichment of textual inputs using diverse linguistic features.,2207.00232,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0184,keyword,online task scheduling fairness reinforcement learning,2008.00207,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0185,question,How do fine-tuned Transformer models improve factual accuracy in automatic summarization?,2005.11739,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0186,description,Designing an advanced waste management solution for densely populated urban areas to address increasing waste collection challenges,2303.14436,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0187,keyword,unsupervised tracking diffusion models,2407.08394,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0188,question,How do online methods improve solving Extensive Form Correlated Equilibria?,2212.14317,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0189,description,A novel cross-layer ensemble strategy for enhancing the robustness and reliability of deep learning models against adversarial attacks.,1910.01742,4.0,1.0,1.0,3.0,1.0,1.0,3.0
+q0190,keyword,non-asymptotic log-likelihood bounds exponential family,2111.06826,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0191,question,How do contrastive learning and masked image modeling affect the shape and texture representation in vision transformers?,2305.00729,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0192,description,Seeking studies exploring the enhancement of vision-language model robustness through extensive adversarial pre-training and additional defense mechanisms.,2501.09446,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0193,keyword,interactive example selection machine teaching,2009.09723,2.0,2.0,2.0,1.0,14.0,3.0,1.0
+q0194,question,How does cognitive synergy manifest among different levels of AI agent architectures?,1703.04361,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0195,description,A comprehensive open-source benchmark for evaluating machine learning-based heuristics on the Maximum Cut problem across different instance sets and evaluation metrics,2406.11897,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0196,keyword,rice variety detection hyperspectral CNN,1805.11491,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0197,question,How do advanced image augmentation techniques enhance animal classification accuracy in wildlife images?,1907.13037,56.0,1.0,10.0,1.0,2.0,10.0,1.0
+q0198,description,A parallelizable variational autoencoder using state space models for efficient sequence generation and training.,2407.08415,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0199,keyword,efficient collaborative learning noise mitigation,2012.10569,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0200,question,How does HO-Gaussian improve rendering quality in urban scenes with distant and low-textured areas?,2403.20032,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0201,description,Seeking studies offering innovative methods for enhancing model performance across diverse data sources with rigorous theoretical foundations and practical validation.,1805.08727,,,,,,,
+q0202,keyword,unimodal bandit Thompson sampling regret analysis,2106.08187,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0203,question,How does adjusting the learning rate schedule impact model performance and training efficiency?,2003.03977,1.0,,9.0,7.0,26.0,3.0,7.0
+q0204,description,Identifying true gene regulatory networks in datasets affected by selection bias and latent confounders without relying on strong parametric models.,2501.10124,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0205,keyword,graph learning evaluation flaws,2402.15680,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0206,question,How do Gabor filterbank features enhance deep learning performance in various speech recognition conditions?,1702.04333,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0207,description,An algorithm leveraging Slow Feature Analysis to achieve stable global navigation in environments with obstacles or across multiple rooms.,1805.08565,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0208,keyword,algorithmic recourse non-differentiable costs multi-criteria optimization,2502.07214,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0209,question,How does real-time organ classification improve efficiency in medical imaging workflows?,2404.18731,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0210,description,"Developing advanced forecasting models to enhance accuracy and stability in mid-term electricity load predictions through decomposition, feature engineering, and stacked ensemble learning techniques.",2306.10826,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0211,keyword,pixel-level encryption deep learning security,2203.16780,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0212,question,How does pretraining on natural language enhance performance on diverse non-textual tasks?,2103.05247,1.0,21.0,3.0,1.0,1.0,1.0,1.0
+q0213,description,"Framework for predicting human movements using wavelet transformation and diffusion models, focusing on capturing complex temporal dynamics.",2411.16964,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0214,keyword,efficient kv cache eviction long-context models,2408.03675,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0215,question,How does data poisoning affect fair representation learning models?,2309.16487,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0216,description,Developing a multi-modal image-based system for precise classification and disassembly of diverse electronic waste items,2209.03509,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0217,keyword,image manipulation attacks deployability,2204.09397,2.0,4.0,1.0,1.0,3.0,1.0,1.0
+q0218,question,How does dynamic appearance modeling improve the accuracy of motion estimation in single video frames?,2312.02134,1.0,6.0,2.0,1.0,3.0,1.0,1.0
+q0219,description,Benchmarking automated theorem proving for solving complex programming problems with associated correctness proofs,2502.05714,3.0,1.0,2.0,1.0,1.0,2.0,1.0
+q0220,keyword,enhance bilingual lexicon for diverse language pairs,2210.14378,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0221,question,How does ScoreNet efficiently focus on key diagnostic areas in pathology images?,2202.07570,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0222,description,Seeking studies that establish upper limits on the performance gap between learned meta-priors and optimal policies across different tasks in meta-reinforcement learning.,2410.09728,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0223,keyword,ai ml wireless positioning standards review,2501.14970,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0224,question,How can evaluating language models with math problem datasets help identify gaps in their understanding of educational standards?,2408.04226,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0225,description,Developing an AI system for enhancing radiologist assessments of thyroid nodules through interactive diagnostics,2402.02401,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0226,keyword,diverse amodal object datasets benchmarks,2312.12433,1.0,3.0,2.0,1.0,1.0,1.0,1.0
+q0227,question,How does integrating multiple text normalization steps enhance performance in NLP?,1903.11340,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0228,description,Benchmarking image classifier robustness against common environmental corruptions and exploring novel forms of visual variation resilience.,1807.01697,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0229,keyword,oie performance scientific texts,1802.05574,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0230,question,How does term variability affect the discoverability of biomedical research papers?,1705.08321,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0231,description,Finding a method for cross-domain visual place recognition using unsupervised attention aggregation and domain adaptation techniques,1909.05163,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0232,keyword,egocentric object segmentation text supervision neural network,2410.01341,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0233,question,How do varying guardrails impact both security and usability in AI models?,2504.00441,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0234,description,Benchmarking efficient attention mechanisms across diverse attention patterns for improved model efficiency and generalizability,2210.07661,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0235,keyword,competition impact model scalability social welfare,2306.14670,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0236,question,What are the computational complexities of approximating optimal fuzzy K-means solutions?,1512.05947,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0237,question,How can predicting the layout of partially explored areas enhance the efficiency of autonomous robot exploration in indoor environments?,2004.06967,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0238,keyword,image clarity enhancement large skies,1805.02142,,2.0,21.0,5.0,2.0,24.0,5.0
+q0239,question,How does the method capture and identify evolving nonlinear dynamics without relying on labeled data?,1804.05170,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0240,description,Developing scalable AI approaches to assess diverse and complex analogical reasoning across multiple dimensions using annotated fable corpora.,2206.07167,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0241,keyword,non-causal graph estimation methods,2410.09480,39.0,1.0,6.0,1.0,1.0,9.0,1.0
+q0242,question,How does the SSAE method improve the generation of adversarial examples compared to traditional approaches?,2107.09225,1.0,3.0,1.0,5.0,14.0,1.0,5.0
+q0243,description,A comparative study on predicting the veracity of rumours using different stance classification models across various datasets and languages,1907.01304,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0244,keyword,covid-19 pneumonia xray classification dataset enhancement,2004.12786,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+q0245,question,How does the mixB2DPPCA model enhance clustering and reconstruction accuracy for complex 2D data?,1601.01431,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0246,description,Model extension of Additive Voronoi Tessellations for binary classification with improved performance over traditional methods in predicting loan approvals.,2503.21792,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0247,keyword,ensemble teacher experience knowledge transfer,2202.12488,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0248,question,How does learning and reusing nogoods enhance solving efficiency in answer set programming?,2008.03100,1.0,2.0,1.0,1.0,7.0,3.0,1.0
+q0249,description,"Seeking research papers that introduce innovative deep learning architectures for multilingual handwriting recognition systems, focusing on significant performance improvements and novel input encoding techniques.",1902.10525,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0250,keyword,large egocentric 3d pose dataset stereo images,2208.01633,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0251,question,How does the structure of auto-encoders relate to signal recovery techniques?,1605.07145,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0252,description,method for dissecting feature space alignment into individual concepts for enhanced comparison,2412.06639,1.0,3.0,1.0,1.0,1.0,1.0,1.0
+q0253,keyword,robotic physical task planning simulation,2406.00001,4.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0254,question,How do flag manifolds improve subspace analysis in datasets with outliers and high dimensions?,2006.14086,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0255,question,How do human-centered HCI and UX design enhance and shape explainable AI technologies?,2110.10790,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0256,keyword,quantum uncertainty management methods,2102.07652,3.0,2.0,2.0,1.0,2.0,2.0,1.0
+q0257,question,How does the algorithm ensure discovery of functional independence in conservation laws?,2203.12610,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0258,description,A computational system for identifying dynamic gestures using accelerometer data across different datasets and modes of operation,1809.05839,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0259,keyword,relevance labeling llm evaluation challenges,2408.08896,22.0,1.0,2.0,1.0,1.0,3.0,1.0
+q0260,question,How does increasing transformer depth affect performance across different benchmarks?,2203.00555,,12.0,24.0,10.0,4.0,14.0,9.0
+q0261,description,Enhancing segmentation accuracy of medical images using online learning techniques and auxiliary models.,2406.00956,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0262,keyword,quantum multiclass classification mnist,2203.15368,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0263,question,How does learn2learn address the challenges of prototyping and reproducibility in meta-learning research?,2008.12284,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0264,description,Developing hierarchical semantic environments to improve graph invariant learning for out-of-distribution generalization across diverse datasets.,2403.01773,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0265,keyword,rotating machinery state prediction dynamic evaluation,2203.16006,2.0,1.0,2.0,1.0,1.0,2.0,1.0
+q0266,question,How does traditional evaluation bias towards fitting test sets affect data curation effectiveness?,2405.18253,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0267,description,method for accurately estimating and preserving the distribution of parameters in differential equation models from repeated cross-sectional time series data,2404.14873,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0268,keyword,transformer tracking point update mechanism,2407.16291,1.0,7.0,2.0,1.0,2.0,1.0,1.0
+q0269,question,How does representing 3D shapes as point clouds improve text-to-shape matching accuracy?,2107.01872,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0270,description,Method leveraging deep metric learning to address imbalance issues in time-series fault diagnosis across multiple datasets.,2107.03786,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0271,keyword,fast video codec optimization techniques,2502.20762,14.0,1.0,3.0,1.0,1.0,3.0,1.0
+q0272,question,How can we leverage large-scale Web data to improve the completeness of event and movie descriptions?,1803.00446,23.0,17.0,11.0,22.0,,55.0,55.0
+q0273,description,A method for generating detailed 3D indoor scenes from simple floorplans using diffusion models for multi-view consistency.,2406.20077,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0274,keyword,memory wear leveling kvs clustering writes optimization,2011.02556,10.0,1.0,2.0,1.0,1.0,3.0,1.0
+q0275,question,How does incorporating historical context improve dynamic graph embeddings for complex temporal analytics?,2307.02588,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0276,question,How do segmentation models benefit from Divisive Normalization across various environmental and lighting conditions?,2407.17829,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0277,keyword,continual learning neural networks synaptic plasticity cognitive adaptation,2011.13553,1.0,6.0,2.0,4.0,6.0,2.0,4.0
+q0278,question,How do data augmentations enhance offline reinforcement learning performance in robotic tasks?,2103.06326,3.0,1.0,1.0,3.0,2.0,2.0,3.0
+q0279,description,Developing low-cost terrestrial laser scanning systems for automated and efficient 3D vegetation mapping in ecological studies.,2401.05891,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0280,keyword,mixed-variable gsa sobol lvgp optimization design space,2310.15124,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0281,question,How does filtering out distorted images improve digit recognition accuracy?,2307.14343,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0282,description,Seeking studies revealing consistent relationships among logits across different neural network models for diverse categorizations.,2211.12339,,4.0,10.0,6.0,2.0,6.0,6.0
+q0283,keyword,scale-aware monocular depth ego-motion training,2207.04680,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0284,question,How can we efficiently detect unnecessary memory operations without excessive overhead?,2011.09501,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0285,question,"How can deep neural networks better reflect the role of synapses rather than neurons, according to a structural analogy with biological neural networks?",2111.01297,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0286,keyword,online story comprehension tool features,1808.00048,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0287,question,How does adjusting activation scaling improve out-of-distribution detection accuracy?,2310.00227,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0288,question,How do simple auto-regressive models trained on thought processes approximate complex functions and tasks?,2309.06979,1.0,14.0,1.0,1.0,1.0,1.0,1.0
+q0289,keyword,synthetic medical records masked lm HIPAA compliance,2409.09831,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0290,question,How does the soft label learning mechanism enhance model robustness in multilabel learning?,2301.03283,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0291,question,How to quantify and mitigate sensitivity in recommender systems caused by subtle variations in training data?,2201.12686,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0292,keyword,federated learning convergence bounds SGD bias,2111.03741,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0293,question,What conditions ensure the best possible error when approximating Lipschitz operators using adaptive sampling?,2410.23440,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0294,description,Seeking studies exploring novel methods for improving image compression and decompression efficiency using advanced machine learning models without relying on traditional algorithms.,2310.05299,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0295,keyword,wind turbine power prediction models,2403.00975,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0296,question,What alternative principles can explain the derivation of distributional PCA?,2306.13503,3.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0297,description,An exact solution algorithm for the 0-1 loss linear classification problem with polynomial-time complexity for non-linearly separable data,2306.12344,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0298,keyword,ppg bp prediction error distribution analysis,2104.09313,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0299,question,How can continuous monitoring of railway tracks using video analysis help in accurately locating and identifying switch points?,1712.08036,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0300,description,Dataset and framework for enhancing language models through iterative reasoning over interconnected textual knowledge graphs,2404.07103,2.0,1.0,1.0,1.0,1.0,1.0,2.0
+q0301,keyword,high-fidelity character animation framework,2503.05978,2.0,3.0,1.0,1.0,10.0,6.0,1.0
+q0302,question,What conditions are necessary for an embodied AGI to achieve stable development within the metaverse?,2402.06660,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0303,description,Understanding the statistical complexity needed to accurately approximate functions on low-dimensional manifolds embedded in high-dimensional spaces without relying on specific embeddings.,2408.06996,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0304,keyword,temporal-static tensor factorization EHR phenotyping efficiency,1911.05843,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0305,question,How do reward estimators work when observing a demonstrator's learning process?,2106.14866,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0306,description,Identifying and segmenting overlapping cervical cells with low cytoplasm contrast through automated methods.,1505.05601,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0307,keyword,deep neural network defense methods effectiveness,2004.11273,8.0,66.0,19.0,1.0,,51.0,51.0
+q0308,question,How do neural networks perform in extracting topological features from synthetic 3D point clouds?,2309.16968,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0309,description,Seeking research that detects and classifies characters on integrated circuits while improving model accuracy through semi-supervised learning techniques.,2104.03544,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0310,keyword,rusty area segmentation construction images,2311.09849,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0311,question,How does RecolorCloud improve the visual quality and usability of large point clouds?,2310.12470,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0312,description,Developing a method to adapt causal representations across different environments using temporal image sequences and intervention targets.,2403.09830,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0313,keyword,model-driven k-space interpolation diffusion MRI,2304.05060,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0314,question,What measures ensure fairness and governance in distributed AI systems?,2402.01096,1.0,5.0,1.0,1.0,1.0,1.0,1.0
+q0315,description,Developing efficient compression and rendering techniques for real-time 6DOF point cloud streaming with improved quality and reduced processing times.,2406.05915,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0316,keyword,inverse analysis persistence diagrams machine learning,1706.10082,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0317,question,How does integrating a lithography simulator with an object detection model improve hotspot detection accuracy?,2409.10021,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0318,description,Seeking research exploring probabilistic methods to enhance k-shot learning by integrating both feature and class information for improved performance and uncertainty quantification.,1706.00326,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0319,keyword,non-linear functional data neural networks simulation studies,2104.09371,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0320,question,How does deep TFC avoid the need for grid discretization in solving PDEs?,1812.08625,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0321,question,How can we enhance educational AI systems through better evaluation frameworks and diverse benchmarking criteria?,2407.12687,3.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0322,keyword,commonsense inference model regularization,2005.08156,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0323,question,How does blind compressed sensing improve magnetic resonance image reconstruction from limited data?,1501.02923,1.0,1.0,1.0,3.0,1.0,1.0,3.0
+q0324,description,Seeking studies exploring the integration of deep reinforcement learning models with adaptive microservices architectures to enhance self-adaptation and performance.,1901.04011,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0325,keyword,crime event embeddings time-location analysis,1806.06095,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0326,question,How do different model sizes and dataset sizes impact VLM grounding abilities?,2404.19128,1.0,5.0,1.0,1.0,1.0,1.0,1.0
+q0327,description,Enhancing SAR-based oil spill segmentation through generative data augmentation and knowledge transfer techniques,2412.08116,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0328,keyword,behavioral features autism ADHD differentiation clinical assessment,2411.10479,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0329,question,How does incremental view selection improve efficiency in large-scale neural radiance field reconstructions?,2407.18611,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0330,description,Finding methods to enhance superoptimization through more intelligent proposal distributions in stochastic searches for program improvements.,1612.01094,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0331,keyword,punctuation patterns authorship identification genres evolution,1901.00519,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0332,question,How does the multimodal transformer enhance audio-visual segmentation beyond existing methods?,2307.13236,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0333,description,Estimating nonparametric densities under various loss functions and assessing their impact on convergence rates and optimality.,1902.03511,2.0,3.0,1.0,1.0,1.0,1.0,1.0
+q0334,keyword,wide deep transformer propagation settings,2304.02034,2.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0335,question,How do adaptive policies improve performance in changing non-stationary environments?,2006.08236,1.0,7.0,2.0,1.0,6.0,2.0,1.0
+q0336,question,How can dynamic ad placement maximize platform revenue while adhering to user experience and monetization constraints?,1809.03149,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0337,keyword,context-conditioned reinforcement learning tasks,2502.07978,3.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0338,question,What platforms commonly host Finnish NLP tools developed by academic researchers?,2109.11326,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0339,description,Identifying outliers in dynamic datasets through ensemble clustering and one-class classification without requiring prior knowledge,1712.04129,1.0,1.0,1.0,3.0,1.0,1.0,3.0
+q0340,keyword,multi-step returns dqn ablations,2007.08229,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0341,question,How can AI ethics guidelines ensure fair treatment across different patient groups?,2211.06346,24.0,3.0,4.0,1.0,1.0,3.0,1.0
+q0342,description,Seeking studies that tackle the challenge of classifying real versus fake news across multiple languages and domains using diverse datasets and methodologies.,2207.05133,17.0,14.0,13.0,4.0,6.0,9.0,4.0
+q0343,description,3D depth prediction monocular network occlusion handling,2209.06351,1.0,5.0,1.0,1.0,4.0,1.0,1.0
+q0344,question,How do different parameter portfolios affect the efficiency of dynamic algorithm configuration methods?,2202.03259,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0345,question,"How can neural network-based text compression systems, especially those leveraging LLMs, be optimized to achieve practical compression times without sacrificing compression ratios?",2409.17141,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0346,keyword,evaluating llms for material synthesis questions,2412.10477,6.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0347,question,How does the adaptive learning method for DBN optimize the number of layers compared to traditional approaches?,1807.03486,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0348,description,System for dynamically optimizing bicycle station layouts in dockless bike-sharing networks using predictive analytics and spatial data analysis,2101.07425,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0349,keyword,genome segmentation methods overview,2101.00688,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0350,question,How can conversational AI improve plant care assistance for indoor gardeners?,2401.06807,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0351,description,A scalable approach to machine learning for reducing costs and detection times in credit card fraud detection systems,2206.12415,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0352,keyword,large-scale CD dataset synthesis multi-teacher distillation,2502.13407,1.0,11.0,2.0,1.0,13.0,1.0,1.0
+q0353,question,How does the HDRR model improve temporal moment localization in untrimmed videos?,2111.00417,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0354,description,Optimizing loss functions using continuous evolutionary algorithms to enhance deep neural network performance and regularization in limited-data scenarios.,2002.00059,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0355,keyword,cannabis edibles engagement visuals text analysis,2412.08648,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0356,question,How does BT-Adapter enhance video understanding in existing multimodal dialogue models?,2309.15785,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0357,question,How do methods handle uncertainty in ground truth data for joint image demosaicking and denoising?,2101.04442,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0358,keyword,data science humanitarian policy disparities,2109.00435,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0359,question,How can we improve corrosion detection accuracy for better structural analysis in metal constructions?,2008.05204,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0360,description,A method for efficiently combining features across different layers of deep neural networks to enhance visual recognition tasks without introducing background clutter.,1811.06295,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0361,description,3D object detection point clouds real-time benchmarks,2107.12137,36.0,1.0,11.0,2.0,1.0,11.0,2.0
+q0362,question,How do EPP scores provide direct comparability between different datasets in model performance?,1908.09213,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0363,description,Finding papers that describe methods for aligning books with their corresponding movie adaptations using neural embeddings and context-aware models for enhanced semantic understanding.,1506.06724,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0364,keyword,multimodal ood detection benchmark evaluation,2405.17419,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0365,question,How does the modified winsorized mean compare to other private mean estimators in practice?,2501.14095,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0366,question,How can we develop a player model for general game playing AI that incorporates human-like problem-solving approaches?,1606.00401,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0367,keyword,time series privacy reconstruction methods,2503.20952,1.0,1.0,1.0,4.0,1.0,1.0,4.0
+q0368,question,How does periodic aggregation and compression affect the convergence of federated Q-learning?,2404.10635,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0369,description,"A novel approach to transferring custom filter styles between images without requiring original content images, aiming for real-time performance on mobile devices.",2007.07925,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0370,keyword,3D printing anomaly detection method comparison,2111.02703,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0371,question,How does preventing zero training loss improve model generalization?,2002.08709,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0372,question,How can computational models better capture and analyze temporal structures in language to improve natural language processing?,2208.09012,,,,,8.0,24.0,28.0
+q0373,keyword,language model evolution large datasets adaptation,2503.01155,2.0,3.0,1.0,1.0,1.0,1.0,1.0
+q0374,question,How do traditional machine learning algorithms perform in distinguishing machine-generated from human-generated text across different types?,2403.19725,2.0,1.0,1.0,1.0,2.0,2.0,1.0
+q0375,description,Identifying and correcting label errors in datasets through probabilistic thresholding and data pruning techniques for improved machine learning model performance.,1911.00068,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0376,keyword,political meeting summary generation,2010.12077,21.0,1.0,5.0,1.0,1.0,6.0,1.0
+q0377,question,How does NOAHQA help improve the interpretability and complexity of numerical reasoning in QA models?,2109.10604,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0378,description,"Finding research that explores deep learning approaches for progressive transmission of images over wireless channels, considering both sequential and independent layer retrieval scenarios.",2009.12480,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0379,keyword,time-varying optimization convergence analysis,2410.15923,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0380,question,How does combining different training methods improve argument quality prediction?,2209.08966,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0381,description,"A system to predict organ transplant success using patient characteristics and electronic health records, focusing on personalized and granular predictions.",1611.03934,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0382,keyword,domain alignment adversarial adaptation entropy loss,2006.00223,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0383,question,How does synchronization impact the convergence and stability of distributed stochastic gradient methods?,1812.10995,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0384,question,"Aiming to reduce the domain gap in zero-shot learning, how do we effectively utilize superclasses across different class hierarchies to enhance feature alignment and projection function learning?",1810.08329,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0385,keyword,hallucination reduction multimodal models training,2311.16839,2.0,2.0,1.0,5.0,2.0,1.0,5.0
+q0386,question,How does enhancing text features during test time improve test-time adaptation for vision-language models?,2411.15735,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0387,description,Analyzing how systolic blood pressure affects cardiac health using deep learning and variational autoencoders with clinical biomarker interpretability,1908.04538,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0388,keyword,poisoning attacks hyperparameter sensitivity ML robustness,2003.00040,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0389,question,Does providing visual explanations improve users' ability to identify incorrect predictions from image classifiers?,2008.11721,58.0,1.0,11.0,1.0,1.0,11.0,1.0
+q0390,description,A deep learning approach using Mask-RCNN for precise segmentation of overlapping steatosis areas in liver histopathology images to enhance disease diagnosis and transplantation assessment.,1911.07088,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0391,keyword,malware classification machine learning comparison datasets,2110.15552,1.0,5.0,3.0,5.0,3.0,1.0,5.0
+q0392,question,How does UniGen unify retrieval and question answering into a single model?,2312.11036,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0393,description,Seeking studies proposing innovative strategies to enhance energy efficiency in federated learning systems while balancing robustness against various wireless constraints.,2312.14638,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0394,keyword,online graph embedding IoT FPGA sequential training,2312.15138,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0395,question,How does incorporating logically related knowledge affect the effectiveness of LLM unlearning methods?,2503.04693,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0396,description,Automatic feature extraction from high-level problem descriptions to optimize solver selection for constraint satisfaction problems,2409.15158,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0397,keyword,quantization error restoration finetuning,2402.05147,1.0,3.0,1.0,1.0,1.0,1.0,1.0
+q0398,question,How does adaptive illumination filtering improve deep fog imaging quality?,2404.17503,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0399,description,A novel approach for blind recovery of sparse signals from one-bit noisy measurements using a data-driven and model-based deep learning architecture.,2203.11278,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0400,description,RNA seq generation for protein binding contexts,2502.21274,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0401,question,How does non-contrast-enhanced CT contribute to the detection of liver fibrosis compared to contrast-enhanced CT?,2211.14396,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0402,description,Identifying predictive accuracy regions across diverse material feature spaces to enhance model reliability and adaptivity,2302.06454,22.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0403,keyword,end-to-end speech codec robustness 3kbps,2207.03282,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0404,question,How does the percentage of SMP-C instances with unique stable matchings change with market size?,1505.03463,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0405,description,A straightforward approach to enhance the accuracy of 2D-DIC measurements in asphalt concrete tests despite non-perpendicular camera orientations.,2402.19279,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0406,keyword,efficient object detection FPGA optimizations,2002.08357,3.0,1.0,1.0,1.0,4.0,1.0,1.0
+q0407,question,How does improving traffic demand forecasting aid in speeding up the convergence of DRL-based resource allocation in O-RAN for immersive services?,2309.00489,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0408,description,Understanding the iterative development process of prompts used to interact with AI models in software applications,2409.12447,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0409,keyword,hallucination impact relation extraction datasets detection,2410.08393,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0410,question,How does SAERS improve fashion recommendation by considering user-specific semantic preferences?,1905.12862,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0411,question,How do probabilistic language models outperform cloze completion probability in predicting eye movements during lexical processing?,2202.01128,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0412,keyword,efficient node positioning sparse outliers,2412.10664,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0413,question,How does incorporating an ontology enhance student annotation accuracy and depth in educational materials?,2501.12943,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0414,description,A simple yet effective face recognition approach using a single convolutional neural network trained solely on identity labels without resorting to complex post-training techniques.,1703.08388,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0415,keyword,nutrition expert chatgpt dataset evaluation,2401.08420,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0416,question,How does a neural network enhance text segmentation accuracy without manual feature engineering?,1808.09935,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0417,description,"Techniques for solving imperfect-information games by approximating solutions for the entire game and improving them through individual subgame resolution, demonstrating superior performance over existing methods.",1705.02955,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0418,keyword,language models conspiracy theories detection,2101.00379,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0419,question,How do discrete speech units improve efficiency in end-to-end speech processing models?,2309.15800,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0420,question,How can realistic virtual endoscopic images be generated for endoscopic simulation systems using image-domain translation techniques?,2201.04918,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0421,keyword,online learning user modeling personalization,2201.05156,1.0,1.0,1.0,4.0,3.0,1.0,4.0
+q0422,question,How does incorporating online action segmentation improve the accuracy of online action detection?,2208.14209,2.0,3.0,2.0,1.0,4.0,3.0,1.0
+q0423,description,A novel diffusion-based approach for generating fonts that effectively handles complex characters and wide-ranging style variations.,2312.12142,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0424,keyword,llm popularity clusters hierarchy,2307.09793,,1.0,19.0,1.0,1.0,25.0,1.0
+q0425,question,How does the Fermionic Neural Network enhance the accuracy of variational quantum Monte Carlo for predicting molecular dissociation curves?,1909.02487,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0426,description,"Seeking research that innovatively combines video and physiological data for emotion recognition, leveraging attention mechanisms to handle long sequences effectively.",2501.03103,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0427,keyword,binary code approximation nearest-neighbor signed graphs NP-hard,2002.01793,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0428,question,How does HunyuanPortrait maintain temporal consistency in animated portraits?,2503.18860,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0429,question,How can working memory-based video object segmentation models be enhanced to handle inconsistent camera views and context changes?,2410.22451,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0430,description,3D object detection RGB depth fusion training,2104.05932,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0431,question,How does dynnode2vec address the limitations of static network embedding in dynamic graphs?,1812.02356,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0432,description,"A novel approach to enhance pose networks for better self-supervised monocular depth estimation, aiming to improve scene understanding and outperform existing methods on various benchmarks.",2404.12501,1.0,3.0,1.0,1.0,2.0,1.0,1.0
+q0433,keyword,neural network convergence full rank Jacobian,1911.04351,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0434,question,How does TMFG enhance clustering and community detection in large-scale networks?,1505.02445,1.0,1.0,1.0,1.0,5.0,3.0,1.0
+q0435,question,How do sparse feedback mechanisms impact the performance of machine learning algorithms and what strategies can be employed to enhance their effectiveness in such environments?,2108.03988,11.0,1.0,1.0,7.0,1.0,1.0,9.0
+q0436,keyword,ViT knowledge distillation attention mechanism,2210.00944,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0437,question,How does the transformer-based approach improve accuracy in converting piano performances into detailed musical scores?,2410.00210,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0438,description,Finding research that explores neural network training to derive interpretable spatial-temporal logic formulas from datasets for enhanced analysis.,2109.08078,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0439,keyword,graph neural network document reconstruction edges,2011.07048,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0440,question,How does dynamic text prompt selection improve the accuracy of image-text alignment in open-vocabulary scene graphs?,2412.19021,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0441,description,Developing a neural network-based conversational model with advanced loss functions for improved dialogue coherence and mutual information calculation.,2106.02516,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0442,keyword,robotic task improvement opportunities execution feedback,2403.12162,1.0,2.0,1.0,6.0,2.0,1.0,6.0
+q0443,question,How does balancing class distribution across demographics help achieve equalized odds fairness?,2107.08310,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0444,description,Framework for enhancing privacy in data release through task-agnostic synthesis of synthetic sensitive information with differential privacy.,2203.13204,1.0,3.0,1.0,1.0,2.0,1.0,1.0
+q0445,keyword,optimal ANN tuning constraints optimization,2301.01702,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0446,question,How does SmolDocling achieve accurate document feature reproduction across various types of documents?,2503.11576,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0447,description,Seeking research that enhances weakly-supervised group activity recognition using multi-modal motion learning techniques.,2405.18012,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0448,keyword,fast foreground segmentation cascade GMM VAE,1705.09339,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0449,question,How does capturing non-synchronized interactions benefit social skills assessment in autism therapy?,2409.20270,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0450,description,"A zero-shot, on-the-fly adaptation method for medical image models without model updates during inference to address data shift issues.",2203.05574,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0451,keyword,real-time multi-object tracking augmented reality assembly,2402.07677,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0452,question,How can we improve tutorial recommendations for live-streamed video content?,2209.04953,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0453,description,"A novel multimodal architecture that sequentially fuses latent representations across various modalities and predictive tasks, enhancing interpretability and robustness against missing data biases.",2309.14118,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0454,keyword,classifier disagreement analysis single-view methods,1708.04403,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0455,question,"How can defining relevance, representation, and reasoning improve AI system safety?",2210.00608,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0456,description,Identifying ambiguous natural objects like vegetation using straightforward yet accurate machine learning techniques,1708.01986,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0457,keyword,rl exploration strategies llm integration gym environments,2502.11896,2.0,6.0,2.0,1.0,23.0,4.0,1.0
+q0458,question,How does adding Monte Carlo Tree Search improve theorem proving in varied scenarios?,2007.02924,1.0,1.0,1.0,7.0,2.0,1.0,6.0
+q0459,description,Identifying exploratory or lookup intent queries in large-scale search engines without relying on session data or query length,2110.04640,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0460,keyword,concurrent activity recognition system features temporal modeling,1812.02817,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0461,question,How can incorporating the given aspect improve the accuracy of sentiment analysis in reviews?,2106.10816,4.0,5.0,3.0,2.0,7.0,3.0,2.0
+q0462,description,A method to enhance understanding of information mixing in transformer models beyond self-attention weights through comprehensive encoder analysis.,2301.12971,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0463,keyword,eigen decomposition inverse matrix optimization deep learning,2402.03295,6.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0464,question,Which basis dictionary offers better performance for image denoising using compressive sensing?,2111.07254,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0465,description,Seeking research exploring automated generation of evolutionary algorithms through genetic programming techniques for diverse computational challenges.,2109.13110,1.0,3.0,1.0,3.0,1.0,1.0,3.0
+q0466,keyword,multi-sequence multi-task user-level recommender system,2102.06950,3.0,6.0,2.0,1.0,1.0,1.0,1.0
+q0467,question,How do source-side attention mechanisms affect model performance in pre-trained language models for dialogue?,2010.12780,1.0,3.0,1.0,1.0,3.0,1.0,1.0
+q0468,description,Exploring how varying sparsity levels within different layers can enhance the efficiency and performance of large language models.,2310.05175,9.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0469,keyword,robust regression small datasets,2006.09702,6.0,1.0,1.0,1.0,1.0,2.0,1.0
+q0470,question,How does adapting daytime models to nighttime images without using nighttime annotations work?,2005.14553,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0471,description,Finding studies that apply deep learning models to smartphone sensor data for distinguishing between healthy and MS patient mobility patterns.,2103.09171,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0472,keyword,ai impact sustainable development goals,1905.00501,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0473,question,How can AI enhance the design and optimization of complex particle detector layouts?,2405.16279,1.0,2.0,1.0,1.0,2.0,1.0,1.0
+q0474,description,Synthetic generation of realistic ultrasound liver images to enhance CNN performance in liver disease classification,2107.12775,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0475,keyword,heterogeneous relation network recommendation,2204.12288,2.0,4.0,1.0,1.0,2.0,1.0,1.0
+q0476,question,How do semantic networks help uncover similarities between countries' diplomatic stances in UN debates?,1707.09491,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0477,description,Investigating the Lipschitz continuity of self-attention mechanisms in neural networks and proposing modifications to ensure stability and invertibility.,2006.04710,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0478,keyword,comparative study of regularization methods for HAR,2304.13327,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0479,question,How does gradient-only approximation line search (GOALS) perform compared to other learning rate methods in dynamic mini-batch sub-sampling?,2105.10915,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0480,description,"Seeking research exploring the development and evaluation of language-specific fact-checking models, particularly for Chinese, to address limitations of existing multilingual approaches.",2401.15498,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0481,keyword,image ranking optimization mAP,1906.07589,2.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0482,question,How does Mint efficiently discover significant numerical patterns compared to existing methods?,2011.14843,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0483,description,A technique to automatically assess both explicit and implicit bias in language across diverse media sources,1905.13364,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0484,keyword,medical dialogue entity transitions model,2305.18109,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0485,question,Can new algorithms support both client sampling and multiple local training steps for heterogeneous data?,2212.14370,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0486,question,"How effective is a multi-head attention mechanism compared to spatio-temporal layouts in recognizing human actions across various datasets, especially in background-cluttered scenarios?",2111.01936,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0487,keyword,mmWave relay selection prediction method,1907.12616,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0488,question,How does varying noise levels impact the emergence of compositional communication in signaling games?,2111.06464,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0489,description,A novel application of multi-input multi-output architectures to enhance object detection performance while reducing computational costs and improving robustness.,2111.13065,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0490,keyword,user biases latent quality modeling,1705.05098,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0491,question,What languages besides the closest one can still significantly boost sequence tagging models?,2005.09389,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0492,description,Developing an AI system to automatically generate SQL queries from natural language questions about database tables.,1801.00076,3.0,3.0,2.0,1.0,2.0,1.0,1.0
+q0493,keyword,categorical sequence modeling network constraints,2007.02861,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0494,question,How does a sparse input approach enhance real-time behavior prediction for autonomous vehicles in complex urban settings?,2206.00991,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0495,description,Overview of techniques combining shape recovery from shading with additive manufacturing methodologies,2309.10549,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0496,keyword,feature importance coherence framework inconsistency,2206.08204,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0497,question,How does a semi-supervised DNN approach improve clustering performance on high-dimensional data?,2007.05830,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0498,description,"Comparing compressed models to their full counterparts across multiple aspects including performance, data handling, and security reveals significant discrepancies.",2407.13174,90.0,1.0,3.0,1.0,1.0,3.0,1.0
+q0499,keyword,machine learning edge caching taxonomy 5g,2006.16864,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0500,question,How does using convolutional autoencoders improve lip reading accuracy at the word level?,1805.12371,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0501,description,Estimating unbiased bisimulation metrics for continuous state-action spaces to enhance policy generalization in the presence of visual distractions.,2201.12300,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0502,keyword,bipedal robot navigation height constraints dynamic planning,2109.05714,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0503,question,How can H&E-based models help identify NSCLC patients likely to have MET overexpression?,2310.07682,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0504,question,How can self-supervised feature learning effectively capture image aesthetics without relying heavily on manual annotations?,1911.11419,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0505,keyword,real-time insider threat detection framework evaluation,2403.09209,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0506,question,How do spontaneous speech conditions affect automatic pathological speech detection accuracy?,2406.09968,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0507,question,"Aimed at bridging the gap in empirical research, how can we apply abductive inference principles to enhance data-driven hypothesis formation in economics and statistics?",2111.08054,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0508,keyword,autonomous driving predictive model scalability,2412.14415,49.0,1.0,12.0,1.0,1.0,11.0,1.0
+q0509,question,How does the new dataset improve accuracy in mapping urban pedestrian pathways?,2303.02323,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0510,description,Seeking research that enhances language-grounding performance through improved bounding box refinement techniques in image captioning and visual question answering tasks.,1912.00076,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0511,keyword,quantum coupon collector sample complexity bounds,2403.03295,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0512,question,How does feature selection improve classification accuracy for minority classes in imbalanced datasets?,2103.11678,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0513,question,"How can incorporating local historical movement patterns enhance trajectory forecasting models, especially when traditional datasets are limited?",2207.09646,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0514,keyword,3D medical image segmentation techniques,1812.09834,16.0,8.0,11.0,6.0,23.0,15.0,6.0
+q0515,question,How does using a critic model provide more efficient rewards in reinforcement learning for language models?,2401.07382,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0516,description,"Exploring effective temporal summarization and representation learning from continuous, real-world egocentric video streams through a hierarchical memory approach.",2501.12254,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0517,keyword,aspirational service robots knowledge foundations,2404.04267,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0518,question,How can AI-generated summaries help in creating more effective category systems?,2008.08428,,1.0,13.0,1.0,1.0,19.0,1.0
+q0519,description,A comprehensive review and benchmarking of non-transferable learning methods to assess their generalization and robustness against adversarial attacks.,2502.13593,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0520,keyword,small organ segmentation improvement CT,1612.08230,5.0,2.0,2.0,2.0,2.0,2.0,2.0
+q0521,question,How do different Foundation Models impact performance and uncertainty in cross-AOI predictive tasks?,2409.08744,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0522,description,Seeking studies that investigate enhancing sign language translation accuracy through targeted feature analysis in diverse datasets.,2409.08780,13.0,2.0,4.0,1.0,2.0,5.0,1.0
+q0523,keyword,multi-view kPCA primal-dual equivalence experiments,2305.17251,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0524,question,How does supervised learning improve style transfer in symbolic music compared to previous unsupervised methods?,1907.02265,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0525,description,Collection of diverse benchmark datasets with detailed difficulty annotations for evaluating and improving language model generalization across varying task complexities.,2409.18433,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0526,keyword,robot symbolic navigation built environments,2001.11684,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0527,question,How does DIRECT-3D leverage noisy and unaligned 3D assets to improve 3D generative model performance?,2406.04322,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0528,description,A novel probabilistic localization system that integrates full odometry data and handles route deviations for robust performance under varied conditions.,2107.07707,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0529,keyword,spatiotemporal user behavior modeling experiments,2006.06820,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0530,question,How does decoupling spatial and temporal cues improve video salient object detection performance?,2105.10110,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0531,description,Identifying effective machine learning models for predicting blood lactate levels without resorting to invasive measurements to improve clinical decision-making.,1910.01473,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0532,keyword,driver decision making neural network timing analysis,2110.04465,,1.0,15.0,1.0,1.0,16.0,1.0
+q0533,question,How does SETTP improve text style transfer in scenarios with scarce resources?,2407.15556,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0534,description,Developing adaptive neural networks capable of continuous learning and adapting to evolving data patterns in nonstationary environments.,2410.10072,1.0,,5.0,3.0,3.0,1.0,3.0
+q0535,keyword,pruned neural networks connectivity enhancement,2208.03662,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0536,question,How do different dimension reduction techniques affect the accuracy of surrogate models for high-dimensional stochastic PDEs?,2202.04648,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0537,description,Finding research that explores flexible generation and initialization of Transformers with varying depths based on adaptable resource constraints.,2312.05614,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0538,keyword,transfer learning correlation metrics,1904.01802,3.0,15.0,2.0,1.0,23.0,2.0,1.0
+q0539,question,How does clustering across multiple graphs differ from traditional node clustering?,2210.11879,8.0,9.0,6.0,3.0,3.0,4.0,3.0
+q0540,description,Identifying and mitigating biases in recommendation systems through consideration of exposure patterns and their impact on user preference estimation.,2012.12862,7.0,10.0,4.0,4.0,11.0,4.0,4.0
+q0541,keyword,mixed gaussian prior trajectory prediction diversity enhancement,2402.12238,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0542,question,How does incorporating an approximate model impact the sample efficiency in learning optimal policies for unknown MDPs?,1912.02986,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0543,description,Combining formal logic with large language models to enhance interactive agent behavior and ensure both procedural adherence and interpretability.,2402.16905,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0544,keyword,flying object detection adaptive motion range surveillance,2301.01917,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0545,question,What learner behaviors are most predictive of continuing through a MOOC?,1710.03323,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+q0546,description,A metric needed to assess the quality of conditional image generation that avoids model-specific training and compares favorably with human evaluators in certain tasks.,2312.14867,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0547,keyword,error consistency neural networks human comparison,2006.16736,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0548,question,How does incorporating more lexical information enhance bilingual lexicon induction in resource-limited scenarios?,2404.04221,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0549,description,Seeking research that develops neural network-based methods for approximating solutions to differential equations through iterative refinement of low-dimensional subspaces.,2105.14094,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0550,keyword,multi-view dl mammogram classification BI-RADS,2112.04490,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0551,question,How does adding mixing processes improve human pose estimation in semi-supervised learning?,2203.07837,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0552,description,A novel algorithm needed to efficiently solve complex multi-agent stochastic control problems by leveraging coordination and heuristic methods for large action spaces.,2304.04346,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0553,keyword,identify model errors without labels,2210.05839,,5.0,18.0,1.0,6.0,23.0,1.0
+q0554,question,How can translation artifacts impact VQA models and what solutions exist?,2406.02331,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0555,description,Developing machine vision algorithms for underwater robots to identify and collect damaged coral from deep-sea reefs.,1511.09067,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0556,description,AI text extraction ESA space documents innovation analysis,2210.03640,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0557,question,How do new metrics improve image-text matching beyond binary relevance?,2110.02623,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0558,description,A method for efficiently predicting solutions to complex partial differential equations over varying shapes using machine learning techniques.,2309.00583,39.0,50.0,35.0,3.0,24.0,26.0,3.0
+q0559,keyword,unsupervised toxicity removal methods comparison,2109.08914,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0560,question,What new mathematical models does the research propose for solving connected dominating sets?,2009.09288,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0561,description,"A need for a comprehensive, modular computational model to represent and simulate traffic rules for autonomous vehicles, focusing on accessibility and interaction with human drivers.",2502.09216,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0562,keyword,revisit Rainbow algorithm insights,2011.14826,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0563,question,How does SynCLR improve performance in dense prediction tasks compared to previous methods?,2312.17742,1.0,20.0,2.0,1.0,4.0,1.0,1.0
+q0564,description,Developing implicit neural representations for generating detailed and interpretable visual attributions in deep learning models.,2501.11784,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0565,keyword,image classification extrapolation deep learning cognition neuroscience,2112.03411,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0566,question,How does handling attribute imbalance improve long-tailed classification performance?,2310.08206,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0567,description,A neural network approach to enhance degraded speech quality through post-training adaptation of mel-spectrogram mappings.,2104.11347,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0568,keyword,multi-view 3d detection methods virtual spaces temporal modeling,2407.16955,2.0,1.0,2.0,1.0,2.0,2.0,1.0
+q0569,question,How do different machine learning models perform in detecting tampered medical images?,2109.12800,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0570,description,Exploring how large-scale generative video models can enhance autonomous driving through semantic scene understanding and trajectory prediction.,2502.15672,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0571,keyword,category-aware domain adaptation methods,2103.04224,1.0,8.0,2.0,1.0,1.0,1.0,1.0
+q0572,question,What conditions ensure the success of learning quantum measurement classes under limited state access?,2308.12304,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0573,description,Identifying timely precursors to food crises through predictive analysis of news article text for improved humanitarian response coordination.,2111.15602,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0574,keyword,multimodal bias removal causal inference,2311.16941,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0575,question,How does integrating source-filter theory improve pitch controllability and synthesis speed in neural vocoders?,2210.15533,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0576,question,How can we enhance image fusion performance by leveraging a specialized model that identifies and recovers missing information through a modular approach?,2305.05970,9.0,1.0,1.0,1.0,1.0,2.0,1.0
+q0577,keyword,intelligent agent reward mechanism constraint avoidance,1605.03143,1.0,7.0,1.0,1.0,2.0,1.0,1.0
+q0578,question,How does the framework improve convergence for non-smooth optimization problems?,2404.09617,,11.0,45.0,36.0,26.0,57.0,57.0
+q0579,description,method for quantum error mitigation using deep learning without noise model or training data,2311.01727,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0580,keyword,detecting poisoned data with robust covariance,2104.11315,1.0,2.0,1.0,1.0,1.0,1.0,1.0
+q0581,question,What compression method for game evaluation functions maximizes winning rates?,2207.02449,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0582,description,"Exploring how intrinsic dimensionality of hidden representations evolves across different neural network architectures and datasets, particularly focusing on distinctions between natural and medical image models.",2408.08381,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0583,keyword,digital tourism trends analysis,2109.09795,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0584,question,How can hybrid federated learning improve communication efficiency for models trained on both horizontally and vertically partitioned medical data?,2404.10110,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0585,description,Investigating predictive models to generate missing works in classical music using neural networks and symbolic data analysis,2005.10539,32.0,1.0,9.0,1.0,1.0,7.0,1.0
+q0586,keyword,latent variable alignment L1 regularization ICA image variation,2106.02923,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0587,question,How does the dual-branch regression network improve ship detection accuracy in varied orientations?,2004.07124,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0588,description,Seeking research that explores using neural networks with time-shifting capabilities to enforce constraints in complex spacecraft trajectory control systems.,2412.03710,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+q0589,keyword,traffic data loss types benchmarks,2412.04733,2.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0590,question,What resources are available for beginners and advanced users on different similarity measurement techniques?,2408.07706,,1.0,9.0,1.0,1.0,10.0,1.0
+q0591,description,"A tool needed to evaluate and analyze model performance across various computer vision tasks, including classification, object detection, and instance segmentation, through unified probabilistic visualizations.",2308.05168,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0592,keyword,neuro-evolution benchmarks effectiveness comparison,1912.05239,4.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0593,question,How does integrating textual information enhance document image understanding models?,2412.12902,1.0,2.0,1.0,1.0,3.0,1.0,1.0
+q0594,description,A dataset for generating synthetic image captions with explicit spatial relations to enhance text-to-image model performance and generalization capability.,2403.00587,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0595,keyword,predicting product quality mms deep learning koopman operators,2309.10193,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0596,question,How can incorporating medical terminology enhance dialogue response quality in healthcare settings?,2210.15551,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0597,description,A method for generating unlearnable audio datasets while preserving their quality using position-based convolutions and private keys.,2401.02135,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0598,keyword,machine learning integration formal verification techniques,1806.03600,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q0599,question,How does integrating MRC techniques enhance coreference resolution accuracy?,1911.01746,2.0,2.0,2.0,1.0,2.0,2.0,1.0
+q0600,description,Synthesizing ethical discussions on generative AI across various models and identifying key normative concerns and their frequency.,2402.08323,1.0,1.0,1.0,1.0,1.0,1.0,1.0
