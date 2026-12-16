@@ -36,6 +36,7 @@ def main():
     p.add_argument("--judge-model", default=None, help="default: same model as --gen-model")
     p.add_argument("--audit-size", type=int, default=40)
     p.add_argument("--out", default="results/rag")
+    p.add_argument("--keep-audit", default=None, help="earlier audit.csv with your S/U labels to carry over")
     p.add_argument("--score-audit", default=None, help="path to a human-labeled audit.csv")
     a = p.parse_args()
 
@@ -72,10 +73,10 @@ def main():
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     summary = summarize(records)
     pd.DataFrame({"metric": list(summary), "value": list(summary.values())}).to_csv(f"{a.out}/summary.csv", index=False)
-    build_audit(records, a.audit_size).to_csv(f"{a.out}/audit.csv", index=False)
+    build_audit(records, a.audit_size, keep=a.keep_audit).to_csv(f"{a.out}/audit.csv", index=False)
     for k, v in summary.items():
         print(f"{k}: {v:.3f}" if isinstance(v, float) else f"{k}: {v}")
-    print(f"\nSaved to {a.out}/. Next: open {a.out}/audit.csv, fill human_label (S or U) for each row, then run:")
+    print(f"\nSaved to {a.out}/. Next: open {a.out}/audit.csv, fill human_label (S or U) for each EMPTY row, then run:")
     print(f"  python run_rag.py --score-audit {a.out}/audit.csv")
 
 

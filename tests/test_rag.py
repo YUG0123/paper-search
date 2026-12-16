@@ -1,5 +1,5 @@
 import pandas as pd
-from src.rag import (build_audit, build_context, cohen_kappa, is_abstention, parse_citations, run_rag_eval,
+from src.rag import (build_audit, evaluate_answer, build_context, cohen_kappa, is_abstention, parse_citations, run_rag_eval,
                      score_audit, split_claims, strip_citations, summarize)
 
 DOCS = [
@@ -40,7 +40,7 @@ def test_parse_citations():
 
 
 def test_strip_and_split():
-    assert strip_citations("Attention helps [1][2].") == "Attention helps ."
+    assert strip_citations("Attention helps [1][2].") == "Attention helps."
     assert len(split_claims("One claim [1]. Another claim [2]. Third.")) == 3
 
 
@@ -99,3 +99,41 @@ def test_audit_roundtrip(tmp_path):
     audit.to_csv(path, index=False)
     r = score_audit(path)
     assert r["judge_vs_human_accuracy"] == 1.0 and r["labeled_claims"] == 2
+
+
+def test_lone_citation_is_glued_to_previous_sentence():
+    claims = split_claims("Attention improves translation. [1] It also helps speech. [2][3]")
+    assert claims == ["Attention improves translation [1].", "It also helps speech [2][3]."]
+
+
+def test_pure_citation_never_becomes_a_claim():
+    ev = evaluate_answer("[1] Attention improves translation [1].", DOCS, StubJudge(), "m")
+    assert all(any(ch.isalpha() for ch in c["text"].replace("[", "")) for c in ev["claims"])
+    assert len(ev["claims"]) >= 1
+
+
+def test_citation_after_period_is_judged_with_its_claim():
+    recs = run("Attention improves translation. [1] It also helps speech. [2]")
+    s = summarize(recs)
+    assert s["citation_rate"] == 1.0 and s["claims_judged"] == 2 and s["faithfulness_judge"] == 0.5
+
+
+def test_audit_keeps_earlier_labels(tmp_path):
+    recs = run("Attention improves translation [1]. It also helps speech [2].")
+    first = build_audit(recs, size=10)
+    first["human_label"] = ["S", "U"]
+    path = str(tmp_path / "old.csv")
+    first.to_csv(path, index=False)
+    again = build_audit(recs, size=10, keep=path)
+    assert sorted(again["human_label"]) == ["S", "U"] and len(again) == 2
+
+
+def test_audit_does_not_carry_a_label_to_changed_evidence(tmp_path):
+    recs = run("Attention improves translation [1]. It also helps speech [2].")
+    first = build_audit(recs, size=10)
+    first["human_label"] = ["S", "S"]
+    first["evidence"] = "something else entirely"      # pretend the cited evidence was different back then
+    path = str(tmp_path / "old.csv")
+    first.to_csv(path, index=False)
+    again = build_audit(recs, size=10, keep=path)
+    assert (again["human_label"] == "").all()

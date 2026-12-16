@@ -70,12 +70,30 @@ def parse_citations(text, k):
 
 
 def strip_citations(text):
-    return re.sub(r"\s+", " ", _CITE.sub("", text)).strip()
+    text = re.sub(r"\s+", " ", _CITE.sub("", text)).strip()
+    return re.sub(r"\s+([.,;:!?])", r"\1", text)
+
+
+def _has_text(s):
+    return bool(re.search(r"[A-Za-z0-9]", strip_citations(s)))
+
+
+_CITE_RUN = r"(?:\[\d+(?:\s*,\s*\d+)*\])(?:\s*\[\d+(?:\s*,\s*\d+)*\])*"
 
 
 def split_claims(answer):
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z\[])", answer.strip())
-    return [p.strip() for p in parts if p.strip()]
+    """Split an answer into sentences, each keeping its own citations.
+    Models often write "... translation. [1] Next sentence", with the citation AFTER the full stop. That citation
+    belongs to the sentence before it, so it is moved in front of the full stop ("translation [1].") before splitting."""
+    text = re.sub(r"([.!?])\s*(" + _CITE_RUN + r")", r" \2\1", answer.strip())
+    parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-Z\[])", text) if p.strip()]
+    claims = []
+    for p in parts:
+        if not _has_text(p) and claims:  # safety net: a part that is only citation marks
+            claims[-1] += " " + p
+        else:
+            claims.append(p)
+    return claims
 
 
 def is_abstention(answer):
@@ -94,6 +112,8 @@ def evaluate_answer(answer, docs, judge_client, judge_model):
         return {"abstained": True, "claims": []}
     claims = []
     for sent in split_claims(answer):
+        if not _has_text(sent):  # nothing but citation marks: not a claim
+            continue
         valid, invalid = parse_citations(sent, k)
         cited = sorted(set(valid))
         supported, evidence = None, ""
@@ -151,13 +171,36 @@ def summarize(records):
 
 
 # ---------- human audit of the judge ----------
-def build_audit(records, size=40, seed=0):
-    """Random sample of judged claims for a human to label (column human_label: S = supported, U = unsupported)."""
+def _label_letter(series):
+    return series.astype(str).str.strip().str.upper().str[:1]
+
+
+def _norm(text):
+    text = re.sub(r"\s+", " ", str(text)).strip().lower()
+    return re.sub(r"\s+([.,;:!?])", r"\1", text)
+
+
+def build_audit(records, size=40, seed=0, keep=None):
+    """Random sample of judged claims for a human to label (column human_label: S = supported, U = unsupported).
+    keep: path to an earlier audit.csv; rows that are still present (same question, claim AND evidence) keep their
+    label, so a re-run does not throw your labeling away. A claim whose evidence changed is not carried over."""
     rows = [{"qid": r["qid"], "claim": strip_citations(c["text"]), "evidence": c["evidence"],
              "judge": "SUPPORTED" if c["supported"] else "UNSUPPORTED", "human_label": ""}
-            for r in records for c in r["claims"] if c["supported"] is not None]
+            for r in records for c in r["claims"] if c["supported"] is not None and _has_text(c["text"])]
+    kept = []
+    if keep is not None:
+        old = pd.read_csv(keep, dtype=str).fillna("")
+        old = old[_label_letter(old["human_label"]).isin(["S", "U"])]
+        key = lambda q, c, e: (str(q), _norm(c), _norm(e))
+        labels = {key(r.qid, r.claim, r.evidence): r.human_label for r in old.itertuples()}
+        for r in rows:
+            k = key(r["qid"], r["claim"], r["evidence"])
+            if k in labels:
+                r["human_label"] = labels[k]
+                kept.append(r)
+        rows = [r for r in rows if key(r["qid"], r["claim"], r["evidence"]) not in labels]
     random.Random(seed).shuffle(rows)
-    return pd.DataFrame(rows[:size])
+    return pd.DataFrame(kept + rows[:max(0, size - len(kept))])
 
 
 def cohen_kappa(a, b):
@@ -170,7 +213,7 @@ def cohen_kappa(a, b):
 
 def score_audit(path):
     df = pd.read_csv(path)
-    lab = df["human_label"].astype(str).str.strip().str.upper().str[:1]
+    lab = _label_letter(df["human_label"])
     df = df[lab.isin(["S", "U"])].copy()
     if df.empty:
         raise ValueError("no rows have human_label S or U yet")
