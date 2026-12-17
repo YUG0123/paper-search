@@ -137,3 +137,12 @@ def test_audit_does_not_carry_a_label_to_changed_evidence(tmp_path):
     first.to_csv(path, index=False)
     again = build_audit(recs, size=10, keep=path)
     assert (again["human_label"] == "").all()
+
+
+def test_citation_as_grammatical_subject_is_not_moved():
+    claims = split_claims("It is hard to compare. [1] extends the benchmark to analyze control policies. Therefore it helps.")
+    assert claims == ["It is hard to compare.", "[1] extends the benchmark to analyze control policies.", "Therefore it helps."]
+
+
+def test_trailing_citation_at_the_very_end():
+    assert split_claims("First claim. Second claim. [1]") == ["First claim.", "Second claim [1]."]

@@ -83,9 +83,13 @@ _CITE_RUN = r"(?:\[\d+(?:\s*,\s*\d+)*\])(?:\s*\[\d+(?:\s*,\s*\d+)*\])*"
 
 def split_claims(answer):
     """Split an answer into sentences, each keeping its own citations.
-    Models often write "... translation. [1] Next sentence", with the citation AFTER the full stop. That citation
-    belongs to the sentence before it, so it is moved in front of the full stop ("translation [1].") before splitting."""
-    text = re.sub(r"([.!?])\s*(" + _CITE_RUN + r")", r" \2\1", answer.strip())
+    Models often write "... translation. [1] Next sentence", with the citation AFTER the full stop. By convention that
+    citation belongs to the sentence before it, so it is moved in front of the full stop ("translation [1].").
+    (Genuinely ambiguous when the next sentence starts with a capital letter; we follow the convention.)"""
+    # Move the citation only when it is a trailing citation: followed by a new sentence (capital letter) or the end.
+    # In "... problem. [1] extends the benchmark ..." the [1] is the grammatical subject of the next sentence
+    # (a lowercase word follows), so it stays where it is.
+    text = re.sub(r"([.!?])\s*(" + _CITE_RUN + r")(?=\s+[A-Z]|\s*$)", r" \2\1", answer.strip())
     parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-Z\[])", text) if p.strip()]
     claims = []
     for p in parts:
