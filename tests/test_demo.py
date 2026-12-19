@@ -121,3 +121,28 @@ def test_build_assets_alignment_check():
     assert check_alignment(dense, df, sample=20) >= 0.9
     shuffled = df.iloc[::-1].reset_index(drop=True)          # rows no longer match the embeddings
     assert check_alignment(dense, shuffled, sample=20) < 0.5
+
+
+def test_latency_helpers():
+    from demo.measure_latency import parse_server_ms, summarize
+    assert parse_server_ms("**458 ms total** (Dense 458 ms) on the allocated Space hardware") == 458.0
+    assert parse_server_ms("**0 ms total** (BM25 0 ms)") == 0.0
+    assert parse_server_ms("") is None and parse_server_ms(None) is None
+    s = summarize([100, 200, 300, None])
+    assert s["n"] == 3 and s["p50"] == 200.0
+    assert summarize([])["n"] == 0
+
+
+def test_measure_mode_stops_after_repeated_failures():
+    from demo.measure_latency import measure_mode
+    calls = {"n": 0}
+
+    def flaky(q):
+        calls["n"] += 1
+        if calls["n"] > 2:
+            raise RuntimeError("GPU quota exceeded")
+        return "**120 ms total** (Dense 120 ms)"
+
+    server, wall, failures, err = measure_mode(flaky, ["a", "b", "c", "d", "e", "f", "g"], max_consecutive_failures=3)
+    assert server == [120.0, 120.0] and failures == 3 and "quota" in err
+    assert calls["n"] == 5          # it gave up after 3 failures in a row instead of hammering the Space

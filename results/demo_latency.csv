@@ -1,0 +1,5 @@
+hardware,method,n,failures,server_p50_ms,server_p95_ms,client_p50_ms,client_p95_ms
+ZeroGPU,BM25,20,0,88,174,2516,4322
+ZeroGPU,Dense,20,0,14,399,2605,4068
+ZeroGPU,Hybrid (BM25 + dense),20,0,85,134,2512,2964
+ZeroGPU,Hybrid + rerank,20,0,146,200,2668,3001
